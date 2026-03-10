@@ -1,0 +1,7 @@
+Hi there, thank you for reaching out to us about the web development course. I'd be happy to help you with your question about the CSS box model.
+
+To answer your question, the concept of the box model is taught in video 18, and you can find the relevant content starting from timestamp 13.02 seconds. 
+
+In this video, we cover the basics of the box model, which is a fundamental concept in CSS. The video explains the concept of the box model, its components, and how it applies to different elements on a web page. 
+
+If you're having trouble finding the relevant video or want more clarification on the box model, feel free to ask, and I'll be happy to guide you further.

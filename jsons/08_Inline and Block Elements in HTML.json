@@ -1,0 +1,1328 @@
+{
+    "chunks": [
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 0.0,
+            "end": 3.8000000000000003,
+            "text": " The illine and block elements are very important in the concept of test."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 3.8000000000000003,
+            "end": 10.0,
+            "text": " The illine elements are the ones that are used only for the width of the screen."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 10.0,
+            "end": 13.44,
+            "text": " This could be set through CSS."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 13.44,
+            "end": 16.8,
+            "text": " If you are enjoying this video, then please like this video."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 16.8,
+            "end": 20.12,
+            "text": " So let's go to the computer screen and watch the illine and block elements closely."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 20.12,
+            "end": 21.6,
+            "text": " There are many good examples of this."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 21.6,
+            "end": 23.400000000000002,
+            "text": " Through Lactural Intro."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 31.0,
+            "end": 35.0,
+            "text": " So there is time for us to watch the illine and block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 35.0,
+            "end": 38.0,
+            "text": " If you haven't done the playlist and haven't done the code access yet, then do the same."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 38.0,
+            "end": 45.0,
+            "text": " Because videos are made by the code, the videos that are added in the playlist."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 45.0,
+            "end": 50.0,
+            "text": " Now I will do the quick thing, because I will always make a fullter with the name of Video 8."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 50.0,
+            "end": 54.0,
+            "text": " So I have already made 7 videos here, put it in the folder."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 54.0,
+            "end": 57.0,
+            "text": " I will make a video 8 and open it in VS code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 58.0,
+            "end": 65.0,
+            "text": " After opening the VS code, I will make a text or digital HTML and tell you about the index and block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 65.0,
+            "end": 71.0,
+            "text": " I can also type the explanation in the enter and mark, but I will not do it because I can do it when I do this."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 71.0,
+            "end": 74.0,
+            "text": " I will write in line and block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 74.0,
+            "end": 79.0,
+            "text": " I told you about this, but I will put it on the top right now."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 79.0,
+            "end": 82.0,
+            "text": " Why do they want to use illine elements and why I want to use them?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 83.0,
+            "end": 87.0,
+            "text": " So there are elements that only the width of the block elements are needed."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 87.0,
+            "end": 90.0,
+            "text": " Does block elements only need the width of the block elements?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 90.0,
+            "end": 92.0,
+            "text": " They say that we all need the width of the block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " Some people just have to fill the block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 95.0,
+            "end": 98.0,
+            "text": " I will tell you the difference between the block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 98.0,
+            "end": 102.0,
+            "text": " To understand this difference, I will do a little cheating."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 102.0,
+            "end": 104.0,
+            "text": " What is cheating? I will add CSS."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 104.0,
+            "end": 107.0,
+            "text": " You are not reading the CSS, why are you adding CSS?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 107.0,
+            "end": 114.0,
+            "text": " I will do one thing here, that I will write P here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 114.0,
+            "end": 117.0,
+            "text": " I will enter and write here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 117.0,
+            "end": 119.0,
+            "text": " Let's say I am a pair."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 119.0,
+            "end": 123.0,
+            "text": " I will say P to background color."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 123.0,
+            "end": 125.0,
+            "text": " Let us say blue."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 125.0,
+            "end": 127.0,
+            "text": " I will give you a good example."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 127.0,
+            "end": 129.0,
+            "text": " You guys have chosen a color choice."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 129.0,
+            "end": 132.0,
+            "text": " Now let me show you a pair of colors."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 132.0,
+            "end": 134.0,
+            "text": " I will do a anchor tag."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 134.0,
+            "end": 136.0,
+            "text": " It will be fc2."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 136.0,
+            "end": 139.0,
+            "text": " I will write a sttp."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 139.0,
+            "end": 140.0,
+            "text": " Sttps."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 140.0,
+            "end": 142.0,
+            "text": " I will write a sttp."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 142.0,
+            "end": 144.0,
+            "text": " I will write here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 144.0,
+            "end": 149.0,
+            "text": " What I will show you is the background color."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 149.0,
+            "end": 151.0,
+            "text": " I will show it in background color."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 151.0,
+            "end": 153.0,
+            "text": " But I will not do red."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 153.0,
+            "end": 156.0,
+            "text": " I will choose the color in this way."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 156.0,
+            "end": 159.0,
+            "text": " I will tell you in the comment section."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 159.0,
+            "end": 163.0,
+            "text": " If you already know the ninja tag, then comment."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 163.0,
+            "end": 165.0,
+            "text": " I will not do it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 165.0,
+            "end": 167.0,
+            "text": " You have to comment here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 167.0,
+            "end": 170.0,
+            "text": " You can see here, I have given an anchor tag."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 170.0,
+            "end": 172.0,
+            "text": " I have changed it a lot."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 172.0,
+            "end": 176.0,
+            "text": " I will red and red."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 176.0,
+            "end": 177.0,
+            "text": " And this is blue."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " Now you will see the difference."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 179.0,
+            "end": 181.0,
+            "text": " I will click here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 181.0,
+            "end": 184.0,
+            "text": " You will see that the background color is completely white."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 184.0,
+            "end": 187.0,
+            "text": " But you will only get the element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 187.0,
+            "end": 188.0,
+            "text": " Why is this?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 188.0,
+            "end": 191.0,
+            "text": " This is the block element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " And the anchor tag is the inline element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " Inline elements only take place."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 195.0,
+            "end": 197.0,
+            "text": " They are the ones who need it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 197.0,
+            "end": 199.0,
+            "text": " Block elements take completely white."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 199.0,
+            "end": 201.0,
+            "text": " And the content of the content is below."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 201.0,
+            "end": 203.0,
+            "text": " If you take completely white, then the content will be below."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 203.0,
+            "end": 207.0,
+            "text": " Along with that, if I talk about Dev, what is that?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 207.0,
+            "end": 208.0,
+            "text": " Block element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " I am a block element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " And there is a span."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 212.0,
+            "end": 215.0,
+            "text": " Which is like a div, but it is an inline element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 215.0,
+            "end": 218.0,
+            "text": " I am span and I am in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 218.0,
+            "end": 221.0,
+            "text": " And after that, I will add an anchor tag."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " And I will write yes, he is in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " So you can see here, what happened?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " I will show you the code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " So if I write it in new line,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 229.0,
+            "end": 231.0,
+            "text": " By the way, I will tell you how many spaces are there."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 231.0,
+            "end": 233.0,
+            "text": " This content is not added."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 233.0,
+            "end": 236.0,
+            "text": " Because HTML is more than 1."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " And it doesn't include any message."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 238.0,
+            "end": 241.0,
+            "text": " If you want to give space, then you can write here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 241.0,
+            "end": 243.0,
+            "text": " You can write here, I will tell you about it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 243.0,
+            "end": 246.0,
+            "text": " But now I want to show you how it is working."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " So look, what happened?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 248.0,
+            "end": 249.0,
+            "text": " I have written here, this is the first."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 249.0,
+            "end": 250.0,
+            "text": " What is the first?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 250.0,
+            "end": 251.0,
+            "text": " Block element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 251.0,
+            "end": 252.0,
+            "text": " So this is the complete white."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 252.0,
+            "end": 253.0,
+            "text": " The next content will be below."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 253.0,
+            "end": 255.0,
+            "text": " This is what I have written."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 255.0,
+            "end": 257.0,
+            "text": " So only this white is needed."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " And only this white is needed."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 259.0,
+            "end": 262.0,
+            "text": " But the next content that I was saying is that I should have white."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 262.0,
+            "end": 263.0,
+            "text": " So it will not be here."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 263.0,
+            "end": 264.0,
+            "text": " It will be in the next line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " Because it says that I should have white."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 266.0,
+            "end": 267.0,
+            "text": " So it will be in the next line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 267.0,
+            "end": 268.0,
+            "text": " This line cannot be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 268.0,
+            "end": 269.0,
+            "text": " Because this line will be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 269.0,
+            "end": 270.0,
+            "text": " So how will I get white?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 270.0,
+            "end": 271.0,
+            "text": " Google will also be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 271.0,
+            "end": 272.0,
+            "text": " So this white will be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 272.0,
+            "end": 275.0,
+            "text": " If I give background color, I will show it in the whole width."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 275.0,
+            "end": 276.0,
+            "text": " I will show it in the whole width."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " I will give yellow color to it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 278.0,
+            "end": 282.0,
+            "text": " And I will give background color to yellow."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 282.0,
+            "end": 285.0,
+            "text": " And you can see here that yellow is the whole width."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 285.0,
+            "end": 290.0,
+            "text": " So with this, I can place the span and anchor tag in one line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " Because this is an inline element."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " So this is the only way to make the anchor tag as needed."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 294.0,
+            "end": 298.0,
+            "text": " And in the other way, we will give the other elements a chance."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 298.0,
+            "end": 301.0,
+            "text": " So that you can see here that this span,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 301.0,
+            "end": 302.0,
+            "text": " will give the anchor tag as well."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " Now, what will be the anchor tag that will be inline?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " Will it always be a paragraph track block?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 306.0,
+            "end": 307.0,
+            "text": " Will this always be in line?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 307.0,
+            "end": 308.0,
+            "text": " The answer is no."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " You can change it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 310.0,
+            "end": 314.0,
+            "text": " You can set any particular element of the display property from CSS."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " And if you set the display property,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 316.0,
+            "end": 319.0,
+            "text": " then it is not necessary that the block will be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 319.0,
+            "end": 322.0,
+            "text": " It will be a block, also, an element and block element will be in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 322.0,
+            "end": 323.0,
+            "text": " It can be done in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 323.0,
+            "end": 325.0,
+            "text": " We will see in the next CSS."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 325.0,
+            "end": 329.0,
+            "text": " Now I want to point out quickly that the video was not the video of the forms."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 329.0,
+            "end": 332.0,
+            "text": " But I have put it in the folder of video 6."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " So I will do it in video 7."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " And now the video is video 8."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " Okay, now we are doing video 8."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " And there is nothing inside video 7."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 340.0,
+            "end": 343.0,
+            "text": " I will give it a structure quickly."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 343.0,
+            "end": 344.0,
+            "text": " Don't take that tension."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 344.0,
+            "end": 347.0,
+            "text": " I hope that the learnings of the people are getting a lot of things."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 347.0,
+            "end": 350.0,
+            "text": " I will fix it in the comments."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " But I think that doesn't affect us in any way."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 352.0,
+            "end": 353.0,
+            "text": " Because you all understand."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 353.0,
+            "end": 355.0,
+            "text": " And now I will give you the folder of the notes."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 355.0,
+            "end": 356.0,
+            "text": " Sorry, the source code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " You will get the people from the right."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " With that you can download the code with the right.com."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " If you download the notes on the notes,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " and you will get the same complimentary source."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " But I am explaining everything to you."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " Step by step, don't take tension."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 368.0,
+            "end": 371.0,
+            "text": " Okay, so this is our line and block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 371.0,
+            "end": 372.0,
+            "text": " Now which elements are in line?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 372.0,
+            "end": 373.0,
+            "text": " Which block are they?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 373.0,
+            "end": 374.0,
+            "text": " How will you know?"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 374.0,
+            "end": 377.0,
+            "text": " You will know how the dev block is in line."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 377.0,
+            "end": 379.0,
+            "text": " So I will come to practice."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 379.0,
+            "end": 383.0,
+            "text": " But I have made a list of the elements in line and block elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 383.0,
+            "end": 385.0,
+            "text": " Here the list of the block elements,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 385.0,
+            "end": 388.0,
+            "text": " which I have written most commonly used elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 388.0,
+            "end": 389.0,
+            "text": " It is the first one."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 389.0,
+            "end": 391.0,
+            "text": " The first one is used more than the dev."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 391.0,
+            "end": 393.0,
+            "text": " And you will get the end."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 393.0,
+            "end": 395.0,
+            "text": " You will get such elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 395.0,
+            "end": 397.0,
+            "text": " Maybe you don't know about them."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 397.0,
+            "end": 399.0,
+            "text": " But you will get to know."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 399.0,
+            "end": 401.0,
+            "text": " And you will get all the elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 401.0,
+            "end": 403.0,
+            "text": " So you have to learn some self learning."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 403.0,
+            "end": 405.0,
+            "text": " There are many elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 405.0,
+            "end": 407.0,
+            "text": " Which you will get in a lot of less use."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 407.0,
+            "end": 409.0,
+            "text": " But the most commonly used ones,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 409.0,
+            "end": 410.0,
+            "text": " you will see."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " If you have made the whole list of the line elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " You will get the list of the elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " Here I have made a list of the elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " This file is made by TXT."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " So you will get the file of the elements."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 420.0,
+            "end": 423.0,
+            "text": " And the code you need to use is not a false space."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 423.0,
+            "end": 425.0,
+            "text": " You should have told that space is not a part of it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 425.0,
+            "end": 428.0,
+            "text": " In fact, if you write the format document,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " your document format will be a part of it."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 430.0,
+            "end": 431.0,
+            "text": " The code is good."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 431.0,
+            "end": 432.0,
+            "text": " The code is good."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 432.0,
+            "end": 436.0,
+            "text": " When you open the laptop and see the code of your laptop."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " And if you get a code,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " If you write this file,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " then you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " So you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " So you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " So you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " So you will get a good code."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " So that your post is good."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 454.0,
+            "end": 458.0,
+            "text": " Now I would like to give you a quiz from the HTML comments."
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " And this is a quiz that"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " without using BRTAC right of article,"
+        },
+        {
+            "number": "8",
+            "title": "Inline and Block Elements in HTML ",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " and this is a quiz that"
+        }
+    ],
+    "text": " The illine and block elements are very important in the concept of test. The illine elements are the ones that are used only for the width of the screen. This could be set through CSS. If you are enjoying this video, then please like this video. So let's go to the computer screen and watch the illine and block elements closely. There are many good examples of this. Through Lactural Intro. So there is time for us to watch the illine and block elements. If you haven't done the playlist and haven't done the code access yet, then do the same. Because videos are made by the code, the videos that are added in the playlist. Now I will do the quick thing, because I will always make a fullter with the name of Video 8. So I have already made 7 videos here, put it in the folder. I will make a video 8 and open it in VS code. After opening the VS code, I will make a text or digital HTML and tell you about the index and block elements. I can also type the explanation in the enter and mark, but I will not do it because I can do it when I do this. I will write in line and block elements. I told you about this, but I will put it on the top right now. Why do they want to use illine elements and why I want to use them? So there are elements that only the width of the block elements are needed. Does block elements only need the width of the block elements? They say that we all need the width of the block elements. Some people just have to fill the block elements. I will tell you the difference between the block elements. To understand this difference, I will do a little cheating. What is cheating? I will add CSS. You are not reading the CSS, why are you adding CSS? I will do one thing here, that I will write P here. I will enter and write here. Let's say I am a pair. I will say P to background color. Let us say blue. I will give you a good example. You guys have chosen a color choice. Now let me show you a pair of colors. I will do a anchor tag. It will be fc2. I will write a sttp. Sttps. I will write a sttp. I will write here. What I will show you is the background color. I will show it in background color. But I will not do red. I will choose the color in this way. I will tell you in the comment section. If you already know the ninja tag, then comment. I will not do it. You have to comment here. You can see here, I have given an anchor tag. I have changed it a lot. I will red and red. And this is blue. Now you will see the difference. I will click here. You will see that the background color is completely white. But you will only get the element. Why is this? This is the block element. And the anchor tag is the inline element. Inline elements only take place. They are the ones who need it. Block elements take completely white. And the content of the content is below. If you take completely white, then the content will be below. Along with that, if I talk about Dev, what is that? Block element. I am a block element. And there is a span. Which is like a div, but it is an inline element. I am span and I am in line. And after that, I will add an anchor tag. And I will write yes, he is in line. So you can see here, what happened? I will show you the code. So if I write it in new line, By the way, I will tell you how many spaces are there. This content is not added. Because HTML is more than 1. And it doesn't include any message. If you want to give space, then you can write here. You can write here, I will tell you about it. But now I want to show you how it is working. So look, what happened? I have written here, this is the first. What is the first? Block element. So this is the complete white. The next content will be below. This is what I have written. So only this white is needed. And only this white is needed. But the next content that I was saying is that I should have white. So it will not be here. It will be in the next line. Because it says that I should have white. So it will be in the next line. This line cannot be in line. Because this line will be in line. So how will I get white? Google will also be in line. So this white will be in line. If I give background color, I will show it in the whole width. I will show it in the whole width. I will give yellow color to it. And I will give background color to yellow. And you can see here that yellow is the whole width. So with this, I can place the span and anchor tag in one line. Because this is an inline element. So this is the only way to make the anchor tag as needed. And in the other way, we will give the other elements a chance. So that you can see here that this span, will give the anchor tag as well. Now, what will be the anchor tag that will be inline? Will it always be a paragraph track block? Will this always be in line? The answer is no. You can change it. You can set any particular element of the display property from CSS. And if you set the display property, then it is not necessary that the block will be in line. It will be a block, also, an element and block element will be in line. It can be done in line. We will see in the next CSS. Now I want to point out quickly that the video was not the video of the forms. But I have put it in the folder of video 6. So I will do it in video 7. And now the video is video 8. Okay, now we are doing video 8. And there is nothing inside video 7. I will give it a structure quickly. Don't take that tension. I hope that the learnings of the people are getting a lot of things. I will fix it in the comments. But I think that doesn't affect us in any way. Because you all understand. And now I will give you the folder of the notes. Sorry, the source code. You will get the people from the right. With that you can download the code with the right.com. If you download the notes on the notes, and you will get the same complimentary source. But I am explaining everything to you. Step by step, don't take tension. Okay, so this is our line and block elements. Now which elements are in line? Which block are they? How will you know? You will know how the dev block is in line. So I will come to practice. But I have made a list of the elements in line and block elements. Here the list of the block elements, which I have written most commonly used elements. It is the first one. The first one is used more than the dev. And you will get the end. You will get such elements. Maybe you don't know about them. But you will get to know. And you will get all the elements. So you have to learn some self learning. There are many elements. Which you will get in a lot of less use. But the most commonly used ones, you will see. If you have made the whole list of the line elements. You will get the list of the elements. Here I have made a list of the elements. This file is made by TXT. So you will get the file of the elements. And the code you need to use is not a false space. You should have told that space is not a part of it. In fact, if you write the format document, your document format will be a part of it. The code is good. The code is good. When you open the laptop and see the code of your laptop. And if you get a code, you will get a good code. If you write this file, then you will get a good code. So you will get a good code. So you will get a good code. So you will get a good code. So you will get a good code. So that your post is good. Now I would like to give you a quiz from the HTML comments. And this is a quiz that without using BRTAC right of article, and this is a quiz that"
+}

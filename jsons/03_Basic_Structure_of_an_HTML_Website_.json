@@ -1,0 +1,852 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 0.0,
+            "end": 3.72,
+            "text": " What happened? You guys are back in Sigma Web Development course."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 3.72,
+            "end": 7.28,
+            "text": " I am really happy that you guys have given so much love to this course."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 7.28,
+            "end": 9.36,
+            "text": " You guys like this high energy."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 9.36,
+            "end": 13.120000000000001,
+            "text": " Because for Sigma Free course, this is the likes of Sigma Chats."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 13.120000000000001,
+            "end": 15.6,
+            "text": " In today's video, I will explain to you guys basic structure."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 15.6,
+            "end": 17.6,
+            "text": " I will explain to you guys in a website."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 17.6,
+            "end": 20.88,
+            "text": " In that website, you guys will learn a mobile trick."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 20.88,
+            "end": 25.76,
+            "text": " You will learn that you can preview your phone from your website."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 25.76,
+            "end": 30.560000000000002,
+            "text": " You guys can tell me in the comments section that you can get HTML or not."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 30.560000000000002,
+            "end": 32.64,
+            "text": " That will help me structure this course better."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 32.64,
+            "end": 35.480000000000004,
+            "text": " In this video, I will explain the impact of 4GBD."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 35.480000000000004,
+            "end": 38.44,
+            "text": " Because it is very fast about 4GBD."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 38.44,
+            "end": 41.08,
+            "text": " In the coming videos, I will also give you guys quizzes."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 41.08,
+            "end": 44.32,
+            "text": " So learn this video carefully and understand all the concepts."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 44.32,
+            "end": 47.28,
+            "text": " Let's go to the computer screen and let's roll the internet."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 55.839999999999996,
+            "end": 57.839999999999996,
+            "text": " So guys, I am in the computer screen."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 57.839999999999996,
+            "end": 64.56,
+            "text": " Now we will talk about how to use Opening Text, Loosing Text, Structure, and Website."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 64.56,
+            "end": 73.75999999999999,
+            "text": " So here, I will make a new folder called Video3 and open the video3 and open the open with code."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 73.75999999999999,
+            "end": 77.6,
+            "text": " And you guys can see that my theme is blue color."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 77.6,
+            "end": 79.75999999999999,
+            "text": " And many people said that blue is not good."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 79.75999999999999,
+            "end": 82.16,
+            "text": " Look, the theme is their choice."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 82.16,
+            "end": 86.72,
+            "text": " If you want to change the color theme, you can change the color theme."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 86.72,
+            "end": 88.72,
+            "text": " I can use the dark color of the grid up."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 88.72,
+            "end": 90.72,
+            "text": " And I can use the dark color of the grid up."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 90.72,
+            "end": 94.16,
+            "text": " I will add an index.html to make a new file."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 94.16,
+            "end": 95.92,
+            "text": " We already talked about this."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 95.92,
+            "end": 102.56,
+            "text": " If I write the title of the page here and then I will use the link tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 102.56,
+            "end": 106.56,
+            "text": " Or I can link the style.css here."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 106.56,
+            "end": 109.75999999999999,
+            "text": " That's why I am already talking about this in the previous video."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 109.76,
+            "end": 115.52000000000001,
+            "text": " And if I write the script.jsc here and then I will alert the alert."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 115.52000000000001,
+            "end": 117.52000000000001,
+            "text": " So I will not tell you the exact same thing."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 117.52000000000001,
+            "end": 124.56,
+            "text": " If I put a script tag here and then I will just put the script in the script.css.c."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 124.56,
+            "end": 128.56,
+            "text": " And then click here and then open with browser."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 128.56,
+            "end": 130.16,
+            "text": " And then it will come here."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 130.16,
+            "end": 132.96,
+            "text": " And if I write the background of the body here, then it will be red."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 132.96,
+            "end": 134.16,
+            "text": " I will not tell you all this."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 134.16,
+            "end": 136.16,
+            "text": " Because I have already told you guys."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 136.56,
+            "end": 140.56,
+            "text": " I will tell you now that what is the structure of this structure?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 140.56,
+            "end": 141.76,
+            "text": " Why did you write so much?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 141.76,
+            "end": 143.35999999999999,
+            "text": " This is a doubt beginner."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 143.35999999999999,
+            "end": 146.16,
+            "text": " We can write the title and the content directly."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 146.16,
+            "end": 150.56,
+            "text": " If you write so many things here, then I will tell you how many things you need to write."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 150.56,
+            "end": 151.35999999999999,
+            "text": " I will reload it."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 151.35999999999999,
+            "end": 153.35999999999999,
+            "text": " See, the content here is here."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 153.35999999999999,
+            "end": 155.35999999999999,
+            "text": " And this is red color."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 155.35999999999999,
+            "end": 157.76,
+            "text": " Now you will see that I need to reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 157.76,
+            "end": 160.56,
+            "text": " You will see that people need to reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 160.56,
+            "end": 162.56,
+            "text": " When you reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 162.56,
+            "end": 164.56,
+            "text": " So I changed the CSS file."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 164.56,
+            "end": 168.16,
+            "text": " When I change the CSS file, I will need to reload it at the time."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 168.16,
+            "end": 170.56,
+            "text": " If you are using HTML file, you are changing it."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 170.56,
+            "end": 174.56,
+            "text": " You will not need to reload the HTML file changes."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 174.56,
+            "end": 178.56,
+            "text": " Now I will come back here and I will explain to you."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 178.56,
+            "end": 180.56,
+            "text": " This is a basic structure."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 180.56,
+            "end": 181.76,
+            "text": " It is a HTML website."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 181.76,
+            "end": 184.16,
+            "text": " First of all, we write the doc type HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 184.16,
+            "end": 185.76,
+            "text": " Then write HTML tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 185.76,
+            "end": 188.56,
+            "text": " Look, this HTML tag is opening tag or closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 188.56,
+            "end": 190.56,
+            "text": " This is the opening tag of the body."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 190.56,
+            "end": 192.56,
+            "text": " This is the opening tag of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 192.56,
+            "end": 193.56,
+            "text": " This is the closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 193.56,
+            "end": 195.96,
+            "text": " The head content of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 195.96,
+            "end": 199.16,
+            "text": " What is the HTML content?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 199.16,
+            "end": 202.76,
+            "text": " The title content of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 202.76,
+            "end": 204.76,
+            "text": " Now what is the content of the meta?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 204.76,
+            "end": 207.16,
+            "text": " The meta is a self closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 207.16,
+            "end": 208.36,
+            "text": " There are two types of tags."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 208.36,
+            "end": 209.56,
+            "text": " There is a self closing tag in HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 209.56,
+            "end": 211.16,
+            "text": " And there is a pair tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 211.16,
+            "end": 212.16,
+            "text": " What is the pair tag?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 212.16,
+            "end": 214.76,
+            "text": " There is a opening tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 214.76,
+            "end": 216.76,
+            "text": " This is the basic structure HTML website."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 216.76,
+            "end": 219.16,
+            "text": " Now you will see that background red."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 219.16,
+            "end": 220.76,
+            "text": " This is the background red."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 220.76,
+            "end": 222.36,
+            "text": " This is the whole CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 222.36,
+            "end": 224.76000000000002,
+            "text": " If I say CSS, I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 224.76000000000002,
+            "end": 226.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 226.76000000000002,
+            "end": 227.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 227.76000000000002,
+            "end": 229.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 229.76000000000002,
+            "end": 230.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 230.76000000000002,
+            "end": 231.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 231.76000000000002,
+            "end": 233.76000000000002,
+            "text": " I will have to hit it here."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 233.76000000000002,
+            "end": 235.76000000000002,
+            "text": " I will reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 235.76000000000002,
+            "end": 237.76000000000002,
+            "text": " I can also say JavaScript."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 237.76000000000002,
+            "end": 239.76000000000002,
+            "text": " I will say CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 239.76000000000002,
+            "end": 241.76000000000002,
+            "text": " You see, I said it will also be an alert."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 241.76000000000002,
+            "end": 244.76000000000002,
+            "text": " So, you will also reload it."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 244.76000000000002,
+            "end": 246.76000000000002,
+            "text": " This HTML content."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 246.76000000000002,
+            "end": 249.16000000000003,
+            "text": " I had said CSS and JavaScript."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 249.16,
+            "end": 252.76,
+            "text": " This is additionally CSS and JavaScript functionalities."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 252.76,
+            "end": 255.56,
+            "text": " I used this HTML page to link it."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 255.56,
+            "end": 257.56,
+            "text": " Now, I have already told you about the title tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 257.56,
+            "end": 259.96,
+            "text": " This is used to set the page title."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 259.96,
+            "end": 263.15999999999997,
+            "text": " Now, it is not necessary to only see the title here."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 263.15999999999997,
+            "end": 266.15999999999997,
+            "text": " The search engines that you use,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 266.15999999999997,
+            "end": 268.15999999999997,
+            "text": " such as Google search engines,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 268.15999999999997,
+            "end": 271.76,
+            "text": " and you will find code with Harry HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 271.76,
+            "end": 273.96,
+            "text": " So, code with Harry HTML introduction,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 273.96,
+            "end": 276.56,
+            "text": " and all the titles I have added in the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 276.56,
+            "end": 279.96,
+            "text": " You see, here, the title of the HTML introduction is the title."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 279.96,
+            "end": 283.36,
+            "text": " So, these titles are used by the search engines."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 283.36,
+            "end": 284.76,
+            "text": " And parts are used."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 284.76,
+            "end": 286.76,
+            "text": " Now, I will change the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 286.76,
+            "end": 288.96,
+            "text": " So, here, HTML has been working."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 288.96,
+            "end": 290.36,
+            "text": " Now, I will change the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 290.36,
+            "end": 292.76,
+            "text": " You see, here, HTML has been installed."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 292.76,
+            "end": 294.76,
+            "text": " So, titles that are changed,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 294.76,
+            "end": 296.76,
+            "text": " and as soon as they change,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 296.76,
+            "end": 298.76,
+            "text": " they will be changed."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 298.76,
+            "end": 299.96,
+            "text": " As you can see."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 299.96,
+            "end": 303.56,
+            "text": " So, HTML pages' title means"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 303.56,
+            "end": 305.76,
+            "text": " it is not only written here,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 305.76,
+            "end": 307.36,
+            "text": " but also used in SEO."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 307.36,
+            "end": 310.36,
+            "text": " And, let's talk about the content in the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 310.36,
+            "end": 312.96,
+            "text": " So, the content that they describe,"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 312.96,
+            "end": 315.15999999999997,
+            "text": " and I know what is HTML execution."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 315.15999999999997,
+            "end": 316.36,
+            "text": " What is HTML execution?"
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 316.36,
+            "end": 317.76,
+            "text": " It means HTML is executed."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 317.76,
+            "end": 319.36,
+            "text": " I am going to tell you about this page."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 319.36,
+            "end": 320.56,
+            "text": " So, the title of the page is changing."
+        },
+        {
+            "number": "3",
+            "title": "Basic_Structure_of_an_HTML_Website_",
+            "start": 320.56,
+            "end": 321.96,
+            "text": " It is a good SEO practice."
+        }
+    ],
+    "text": " What happened? You guys are back in Sigma Web Development course. I am really happy that you guys have given so much love to this course. You guys like this high energy. Because for Sigma Free course, this is the likes of Sigma Chats. In today's video, I will explain to you guys basic structure. I will explain to you guys in a website. In that website, you guys will learn a mobile trick. You will learn that you can preview your phone from your website. You guys can tell me in the comments section that you can get HTML or not. That will help me structure this course better. In this video, I will explain the impact of 4GBD. Because it is very fast about 4GBD. In the coming videos, I will also give you guys quizzes. So learn this video carefully and understand all the concepts. Let's go to the computer screen and let's roll the internet. So guys, I am in the computer screen. Now we will talk about how to use Opening Text, Loosing Text, Structure, and Website. So here, I will make a new folder called Video3 and open the video3 and open the open with code. And you guys can see that my theme is blue color. And many people said that blue is not good. Look, the theme is their choice. If you want to change the color theme, you can change the color theme. I can use the dark color of the grid up. And I can use the dark color of the grid up. I will add an index.html to make a new file. We already talked about this. If I write the title of the page here and then I will use the link tag. Or I can link the style.css here. That's why I am already talking about this in the previous video. And if I write the script.jsc here and then I will alert the alert. So I will not tell you the exact same thing. If I put a script tag here and then I will just put the script in the script.css.c. And then click here and then open with browser. And then it will come here. And if I write the background of the body here, then it will be red. I will not tell you all this. Because I have already told you guys. I will tell you now that what is the structure of this structure? Why did you write so much? This is a doubt beginner. We can write the title and the content directly. If you write so many things here, then I will tell you how many things you need to write. I will reload it. See, the content here is here. And this is red color. Now you will see that I need to reload the page. You will see that people need to reload the page. When you reload the page. So I changed the CSS file. When I change the CSS file, I will need to reload it at the time. If you are using HTML file, you are changing it. You will not need to reload the HTML file changes. Now I will come back here and I will explain to you. This is a basic structure. It is a HTML website. First of all, we write the doc type HTML. Then write HTML tag. Look, this HTML tag is opening tag or closing tag. This is the opening tag of the body. This is the opening tag of the head. This is the closing tag. The head content of the head. What is the HTML content? The title content of the head. Now what is the content of the meta? The meta is a self closing tag. There are two types of tags. There is a self closing tag in HTML. And there is a pair tag. What is the pair tag? There is a opening tag. This is the basic structure HTML website. Now you will see that background red. This is the background red. This is the whole CSS. If I say CSS, I will say CSS. I will say CSS. I will say CSS. I will say CSS. I will say CSS. I will say CSS. I will have to hit it here. I will reload the page. I can also say JavaScript. I will say CSS. You see, I said it will also be an alert. So, you will also reload it. This HTML content. I had said CSS and JavaScript. This is additionally CSS and JavaScript functionalities. I used this HTML page to link it. Now, I have already told you about the title tag. This is used to set the page title. Now, it is not necessary to only see the title here. The search engines that you use, such as Google search engines, and you will find code with Harry HTML. So, code with Harry HTML introduction, and all the titles I have added in the page. You see, here, the title of the HTML introduction is the title. So, these titles are used by the search engines. And parts are used. Now, I will change the page. So, here, HTML has been working. Now, I will change the page. You see, here, HTML has been installed. So, titles that are changed, and as soon as they change, they will be changed. As you can see. So, HTML pages' title means it is not only written here, but also used in SEO. And, let's talk about the content in the page. So, the content that they describe, and I know what is HTML execution. What is HTML execution? It means HTML is executed. I am going to tell you about this page. So, the title of the page is changing. It is a good SEO practice."
+}

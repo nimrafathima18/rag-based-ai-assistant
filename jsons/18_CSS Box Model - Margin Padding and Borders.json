@@ -1,0 +1,1188 @@
+{
+    "chunks": [
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 0.0,
+            "end": 4.26,
+            "text": " Guys, today in this video we are going to talk about the box model of CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 4.26,
+            "end": 7.28,
+            "text": " There is a content of any element that is there"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 7.28,
+            "end": 10.6,
+            "text": " And then margin, then border and padding"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 10.6,
+            "end": 13.02,
+            "text": " Where is this border, margin and padding?"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 13.02,
+            "end": 15.1,
+            "text": " This is the concept of the box model in CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 15.1,
+            "end": 17.48,
+            "text": " In this video, we will explain all these things"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 17.48,
+            "end": 22.48,
+            "text": " And we will see that margin, border, padding, all these things are set in CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 22.48,
+            "end": 24.04,
+            "text": " So let's go to the computer screen"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 24.04,
+            "end": 25.52,
+            "text": " I am really very excited"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 25.52,
+            "end": 26.92,
+            "text": " Let's go on the intro"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 30.0,
+            "end": 38.0,
+            "text": " So guys, I have already taken the computer screen"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 38.0,
+            "end": 41.6,
+            "text": " And first of all, I will also show you the playlist of the people"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 41.6,
+            "end": 44.0,
+            "text": " And you guys don't click the star pick"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 44.0,
+            "end": 46.0,
+            "text": " And you don't access the app"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 46.0,
+            "end": 48.0,
+            "text": " You guys don't do that, do that"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 48.0,
+            "end": 50.0,
+            "text": " Click the star pick and access the app"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " And so, you have also added the people"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 52.0,
+            "end": 53.0,
+            "text": " You can access it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 53.0,
+            "end": 54.0,
+            "text": " I want to take the app in my mind"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " Okay, so let's take this app"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 56.0,
+            "end": 57.0,
+            "text": " And what will you do?"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 57.0,
+            "end": 59.0,
+            "text": " I have made this folder here"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 59.0,
+            "end": 61.0,
+            "text": " I will try to do it now"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 61.0,
+            "end": 62.0,
+            "text": " I will code this with this"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 62.0,
+            "end": 63.0,
+            "text": " As you can see"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 63.0,
+            "end": 65.0,
+            "text": " And this will open in VS Code"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 65.0,
+            "end": 67.0,
+            "text": " If you guys are not able to open with code option"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 67.0,
+            "end": 70.0,
+            "text": " Which I am very excited to say that our open with code option is not able to open"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 70.0,
+            "end": 72.0,
+            "text": " So for you guys, go to me"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 72.0,
+            "end": 74.0,
+            "text": " What you will do is"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 74.0,
+            "end": 76.0,
+            "text": " Install VS Code twice"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " I will run it with setup twice"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 78.0,
+            "end": 80.0,
+            "text": " And see which options have been checked"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 80.0,
+            "end": 81.0,
+            "text": " Now I will come to the video"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 81.0,
+            "end": 83.0,
+            "text": " And here we will create a 5 by the index."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 83.0,
+            "end": 85.0,
+            "text": " And we will place a boilerplate template"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 85.0,
+            "end": 87.0,
+            "text": " And here I will write CSS box model"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 87.0,
+            "end": 89.0,
+            "text": " After writing CSS box model"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 89.0,
+            "end": 91.0,
+            "text": " I will make a style tech here"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 91.0,
+            "end": 93.0,
+            "text": " Which I will make from it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 93.0,
+            "end": 95.0,
+            "text": " Oops, see how I made a style tech"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 97.0,
+            "end": 99.0,
+            "text": " Is it too fast?"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 99.0,
+            "end": 101.0,
+            "text": " No, it is not fast, it will be fine"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 101.0,
+            "end": 103.0,
+            "text": " So let's make a style tech here"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 103.0,
+            "end": 105.0,
+            "text": " And I will put the styles"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 105.0,
+            "end": 107.0,
+            "text": " And I will tell you how to do it in CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 107.0,
+            "end": 111.0,
+            "text": " First of all, let's take the concept of the concept of CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 111.0,
+            "end": 113.0,
+            "text": " In CSS box model"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 113.0,
+            "end": 115.0,
+            "text": " CSS box inside every CSS box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 115.0,
+            "end": 117.0,
+            "text": " Which we have made from HTML"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 117.0,
+            "end": 119.0,
+            "text": " All of them are box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 119.0,
+            "end": 121.0,
+            "text": " Whether we are a container"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 121.0,
+            "end": 123.0,
+            "text": " Whether we are a div"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 123.0,
+            "end": 125.0,
+            "text": " Whether we are a span"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 125.0,
+            "end": 127.0,
+            "text": " All of them are box inside our CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 127.0,
+            "end": 129.0,
+            "text": " And there are some things inside the box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 129.0,
+            "end": 131.0,
+            "text": " Which I want to show you"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 131.0,
+            "end": 133.0,
+            "text": " So in the commuter screen, you can see that"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 133.0,
+            "end": 135.0,
+            "text": " I have explained the concept of CSS box model"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 135.0,
+            "end": 137.0,
+            "text": " CSS box model means"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 137.0,
+            "end": 139.0,
+            "text": " That your content is out of padding"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 139.0,
+            "end": 141.0,
+            "text": " And it is out of padding"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 141.0,
+            "end": 143.0,
+            "text": " And it is out of the body"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 143.0,
+            "end": 145.0,
+            "text": " So let's take the concept of the concept"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 145.0,
+            "end": 147.0,
+            "text": " One more thing I want to tell you"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 147.0,
+            "end": 149.0,
+            "text": " Is that you know I have made a div box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 149.0,
+            "end": 151.0,
+            "text": " I have made a div box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 151.0,
+            "end": 153.0,
+            "text": " I will write an IMA box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 153.0,
+            "end": 155.0,
+            "text": " And if you see the preview"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 155.0,
+            "end": 157.0,
+            "text": " I will make a box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 157.0,
+            "end": 159.0,
+            "text": " And I have already made a div box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 159.0,
+            "end": 161.0,
+            "text": " Which you will know"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 161.0,
+            "end": 163.0,
+            "text": " When I will add a background"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 163.0,
+            "end": 165.0,
+            "text": " So I will simply write a dot box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 165.0,
+            "end": 167.0,
+            "text": " Which means"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 167.0,
+            "end": 169.0,
+            "text": " I have selected the box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 169.0,
+            "end": 171.0,
+            "text": " And I will say that I will add a background color"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 171.0,
+            "end": 173.0,
+            "text": " From the letter of the background"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 173.0,
+            "end": 175.0,
+            "text": " So this box will be a background color"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 175.0,
+            "end": 177.0,
+            "text": " If we can document the format"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " Which means we will get a formatting"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 179.0,
+            "end": 181.0,
+            "text": " You can see that there is some margin padding already"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 181.0,
+            "end": 183.0,
+            "text": " What I will do is"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 183.0,
+            "end": 185.0,
+            "text": " I will use a universal selector"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 185.0,
+            "end": 187.0,
+            "text": " This browser is played by the player"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 187.0,
+            "end": 189.0,
+            "text": " He says"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 189.0,
+            "end": 191.0,
+            "text": " If he has a developer"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " Then I will add a little bit of the theme"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " And he added a little bit of the margin"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 195.0,
+            "end": 196.84,
+            "text": " And he adds a lot of styles to it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 196.84,
+            "end": 198.84,
+            "text": " And we will need to reset CSS"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 198.84,
+            "end": 200.84,
+            "text": " So I have written a star"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 200.84,
+            "end": 202.84,
+            "text": " And I have written m-0"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 202.84,
+            "end": 204.84,
+            "text": " So m-0"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 204.84,
+            "end": 206.84,
+            "text": " So m-0"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 206.84,
+            "end": 208.84,
+            "text": " So m-0"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 208.84,
+            "end": 210.84,
+            "text": " So m-0"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 210.84,
+            "end": 212.84,
+            "text": " And I will hide this whole thing"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 212.84,
+            "end": 214.84,
+            "text": " So m-0 is not going to be able to do it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 214.84,
+            "end": 216.84,
+            "text": " So I have written an IMA box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 216.84,
+            "end": 218.84,
+            "text": " And I will write an IMA box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 218.84,
+            "end": 220.84,
+            "text": " And I will write a div box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 220.84,
+            "end": 222.84,
+            "text": " And I can add multiple classes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 222.84,
+            "end": 224.84,
+            "text": " I will do box 1, box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 224.84,
+            "end": 226.84,
+            "text": " And I will do box 1, box 1, box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 226.84,
+            "end": 228.84,
+            "text": " And I will do box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 228.84,
+            "end": 230.84,
+            "text": " And I will do box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 230.84,
+            "end": 232.84,
+            "text": " So whatever I will select the box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 232.84,
+            "end": 234.84,
+            "text": " And I will add the element"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 234.84,
+            "end": 236.84,
+            "text": " And I will add it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 236.84,
+            "end": 238.84,
+            "text": " Because you can give multiple classes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 238.84,
+            "end": 240.84,
+            "text": " I told you before"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 240.84,
+            "end": 242.84,
+            "text": " I can add multiple classes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 242.84,
+            "end": 244.84,
+            "text": " And you can see that I have given box 1"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 244.84,
+            "end": 246.84,
+            "text": " And I will write box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 246.84,
+            "end": 248.84,
+            "text": " And I will write box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 248.84,
+            "end": 250.84,
+            "text": " And this box 2"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 250.84,
+            "end": 252.84,
+            "text": " This box is 1"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 252.84,
+            "end": 254.84,
+            "text": " And what I will do in it"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 254.84,
+            "end": 256.84000000000003,
+            "text": " I will give box 1"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 256.84000000000003,
+            "end": 258.84000000000003,
+            "text": " And what I have done here"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 258.84000000000003,
+            "end": 260.84000000000003,
+            "text": " I will write that property"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 260.84000000000003,
+            "end": 262.84000000000003,
+            "text": " Because I want to give it to both boxes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 262.84000000000003,
+            "end": 264.84000000000003,
+            "text": " And I will give it to 10 boxes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 264.84000000000003,
+            "end": 266.84000000000003,
+            "text": " I want to give it in 10 boxes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 266.84000000000003,
+            "end": 268.84000000000003,
+            "text": " And I will write box"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 268.84000000000003,
+            "end": 270.84000000000003,
+            "text": " And some properties"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 270.84000000000003,
+            "end": 272.84000000000003,
+            "text": " Because I want to give box 1 and box 2 in individually"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 272.84000000000003,
+            "end": 274.84000000000003,
+            "text": " And what will I do"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 274.84000000000003,
+            "end": 276.84000000000003,
+            "text": " I will give box 1 classes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 276.84000000000003,
+            "end": 278.84000000000003,
+            "text": " And give box 2 classes"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 278.84000000000003,
+            "end": 280.84000000000003,
+            "text": " And give some elements"
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 280.84,
+            "end": 298.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 298.84,
+            "end": 316.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 316.84,
+            "end": 340.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 340.84,
+            "end": 368.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 368.84,
+            "end": 386.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 386.84,
+            "end": 406.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 406.84,
+            "end": 426.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 426.84,
+            "end": 446.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 446.84,
+            "end": 466.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 466.84,
+            "end": 486.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 486.84,
+            "end": 506.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 506.84,
+            "end": 526.8399999999999,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 526.84,
+            "end": 546.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 546.84,
+            "end": 566.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 566.84,
+            "end": 590.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 590.84,
+            "end": 614.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 614.84,
+            "end": 634.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 634.84,
+            "end": 654.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 654.84,
+            "end": 674.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 684.84,
+            "end": 704.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 704.84,
+            "end": 724.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 724.84,
+            "end": 744.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 744.84,
+            "end": 764.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 764.84,
+            "end": 784.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 784.84,
+            "end": 804.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 804.84,
+            "end": 824.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 824.84,
+            "end": 844.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 844.84,
+            "end": 864.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 864.84,
+            "end": 892.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 892.84,
+            "end": 916.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 916.84,
+            "end": 936.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 936.84,
+            "end": 956.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 956.84,
+            "end": 976.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 976.84,
+            "end": 996.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 996.84,
+            "end": 1016.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 1026.84,
+            "end": 1046.84,
+            "text": " Let us know in the comments below."
+        },
+        {
+            "number": "18",
+            "title": "CSS Box Model - Margin Padding and Borders ",
+            "start": 1056.84,
+            "end": 1076.84,
+            "text": " Let us know in the comments below."
+        }
+    ],
+    "text": " Guys, today in this video we are going to talk about the box model of CSS There is a content of any element that is there And then margin, then border and padding Where is this border, margin and padding? This is the concept of the box model in CSS In this video, we will explain all these things And we will see that margin, border, padding, all these things are set in CSS So let's go to the computer screen I am really very excited Let's go on the intro So guys, I have already taken the computer screen And first of all, I will also show you the playlist of the people And you guys don't click the star pick And you don't access the app You guys don't do that, do that Click the star pick and access the app And so, you have also added the people You can access it I want to take the app in my mind Okay, so let's take this app And what will you do? I have made this folder here I will try to do it now I will code this with this As you can see And this will open in VS Code If you guys are not able to open with code option Which I am very excited to say that our open with code option is not able to open So for you guys, go to me What you will do is Install VS Code twice I will run it with setup twice And see which options have been checked Now I will come to the video And here we will create a 5 by the index. And we will place a boilerplate template And here I will write CSS box model After writing CSS box model I will make a style tech here Which I will make from it Oops, see how I made a style tech Is it too fast? No, it is not fast, it will be fine So let's make a style tech here And I will put the styles And I will tell you how to do it in CSS First of all, let's take the concept of the concept of CSS In CSS box model CSS box inside every CSS box Which we have made from HTML All of them are box Whether we are a container Whether we are a div Whether we are a span All of them are box inside our CSS And there are some things inside the box Which I want to show you So in the commuter screen, you can see that I have explained the concept of CSS box model CSS box model means That your content is out of padding And it is out of padding And it is out of the body So let's take the concept of the concept One more thing I want to tell you Is that you know I have made a div box I have made a div box I will write an IMA box And if you see the preview I will make a box And I have already made a div box Which you will know When I will add a background So I will simply write a dot box Which means I have selected the box And I will say that I will add a background color From the letter of the background So this box will be a background color If we can document the format Which means we will get a formatting You can see that there is some margin padding already What I will do is I will use a universal selector This browser is played by the player He says If he has a developer Then I will add a little bit of the theme And he added a little bit of the margin And he adds a lot of styles to it And we will need to reset CSS So I have written a star And I have written m-0 So m-0 So m-0 So m-0 So m-0 And I will hide this whole thing So m-0 is not going to be able to do it So I have written an IMA box And I will write an IMA box And I will write a div box And I can add multiple classes I will do box 1, box 2 And I will do box 1, box 1, box 2 And I will do box 2 And I will do box 2 So whatever I will select the box And I will add the element And I will add it Because you can give multiple classes I told you before I can add multiple classes And you can see that I have given box 1 And I will write box 2 And I will write box 2 And this box 2 This box is 1 And what I will do in it I will give box 1 And what I have done here I will write that property Because I want to give it to both boxes And I will give it to 10 boxes I want to give it in 10 boxes And I will write box And some properties Because I want to give box 1 and box 2 in individually And what will I do I will give box 1 classes And give box 2 classes And give some elements Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below. Let us know in the comments below."
+}

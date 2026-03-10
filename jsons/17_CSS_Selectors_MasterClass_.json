@@ -1,0 +1,40 @@
+{
+    "chunks": [
+        {
+            "number": "17",
+            "title": "CSS_Selectors_MasterClass_",
+            "start": 0.0,
+            "end": 7.0,
+            "text": " We talked about selectors in this session and we said that selectors are used to select some element"
+        },
+        {
+            "number": "17",
+            "title": "CSS_Selectors_MasterClass_",
+            "start": 7.0,
+            "end": 9.0,
+            "text": " which is going to apply on the style."
+        },
+        {
+            "number": "17",
+            "title": "CSS_Selectors_MasterClass_",
+            "start": 9.0,
+            "end": 14.0,
+            "text": " We can apply the style on the elements of the element and how can we select those elements."
+        },
+        {
+            "number": "17",
+            "title": "CSS_Selectors_MasterClass_",
+            "start": 14.0,
+            "end": 20.0,
+            "text": " For example, with an ID, we can target the element by its name."
+        },
+        {
+            "number": "17",
+            "title": "CSS_Selectors_MasterClass_",
+            "start": 20.0,
+            "end": 26.0,
+            "text": " And we can also decide that if we select the element in a particular type,"
+        }
+    ],
+    "text": " We talked about selectors in this session and we said that selectors are used to select some element which is going to apply on the style. We can apply the style on the elements of the element and how can we select those elements. For example, with an ID, we can target the element by its name. And we can also decide that if we select the element in a particular type,"
+}

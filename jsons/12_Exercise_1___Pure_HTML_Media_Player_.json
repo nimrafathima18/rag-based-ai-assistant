@@ -1,0 +1,474 @@
+{
+    "chunks": [
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 0.0,
+            "end": 6.72,
+            "text": " In today's video, I will give you an exercise and I will solve all these exercises."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 6.72,
+            "end": 9.92,
+            "text": " So in the comment section, you write all the challenges accepted."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 9.92,
+            "end": 15.36,
+            "text": " If you accept my challenge, I will solve a question and you will have to solve it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 15.36,
+            "end": 24.2,
+            "text": " And the more we have studied, Sigma Web Development course, the more exciting you will give a question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 24.2,
+            "end": 27.400000000000002,
+            "text": " I hope you are equally excited. Let's roll the intro."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 30.0,
+            "end": 38.92,
+            "text": " So guys, I have already seen my video in the screen."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 38.92,
+            "end": 45.04,
+            "text": " If you haven't done all the exercises yet, click here and click on the bookmark and do the playlist."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 45.04,
+            "end": 49.6,
+            "text": " And if you haven't done the code access yet, click on the data link below."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 49.6,
+            "end": 52.24,
+            "text": " And I will update the videos as soon as I will be able to upload them."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 52.24,
+            "end": 56.120000000000005,
+            "text": " Now, I will make a folder for the questions."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 56.519999999999996,
+            "end": 58.839999999999996,
+            "text": " The folder name will definitely be video 12."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 58.839999999999996,
+            "end": 61.04,
+            "text": " I will put the shift and open it with code."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 61.04,
+            "end": 63.16,
+            "text": " And I will accept all these challenges."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 63.16,
+            "end": 65.36,
+            "text": " If you accept it, I will be happy with it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 65.36,
+            "end": 66.96,
+            "text": " What do you guys do here?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 66.96,
+            "end": 71.72,
+            "text": " I will make an index.html and I will give you a question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 71.72,
+            "end": 79.03999999999999,
+            "text": " So the question is, you are given 12 video files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 79.03999999999999,
+            "end": 82.28,
+            "text": " Okay? 12 files, 6 audio and 6 video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 84.12,
+            "end": 85.4,
+            "text": " And 6 video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 86.4,
+            "end": 90.60000000000001,
+            "text": " Design a website using HTML only."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 90.60000000000001,
+            "end": 96.08000000000001,
+            "text": " And which shows these 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 96.08000000000001,
+            "end": 99.08000000000001,
+            "text": " Okay? I will drop the toggle word."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 99.08000000000001,
+            "end": 101.28,
+            "text": " So that you can see the word."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 101.28,
+            "end": 104.48,
+            "text": " So you have given 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 104.48,
+            "end": 108.48,
+            "text": " And what is the name of those files? 1.mp3, 2.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 108.48,
+            "end": 113.84,
+            "text": " So let me tell you what is the name of those files? 1.mp3, 2.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 113.84,
+            "end": 117.32000000000001,
+            "text": " So your MP3 is 6.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 117.32000000000001,
+            "end": 121.08,
+            "text": " Then you have 1.mp4, 2.mp4."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 121.08,
+            "end": 123.84,
+            "text": " All the way till 6.mp4."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 123.84,
+            "end": 125.84,
+            "text": " Okay? This is the file."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 125.84,
+            "end": 127.92,
+            "text": " So all these files are the 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 127.92,
+            "end": 130.04,
+            "text": " You have to preview them."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 130.04,
+            "end": 131.6,
+            "text": " So I hope this will happen."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 131.6,
+            "end": 133.24,
+            "text": " It is a very simple question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 133.24,
+            "end": 137.0,
+            "text": " And you can comment quickly and give a challenge accepted."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 137.0,
+            "end": 138.8,
+            "text": " Because if you accept this challenge,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 138.8,
+            "end": 141.12,
+            "text": " write the first challenge accepted in the challenge."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 141.12,
+            "end": 143.96,
+            "text": " And whatever you want to give a code here,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 143.96,
+            "end": 145.24,
+            "text": " I will give it a shout out."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 145.24,
+            "end": 146.44,
+            "text": " I will write a challenge accepted."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 146.44,
+            "end": 148.08,
+            "text": " I will get a shout out."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 148.08,
+            "end": 149.4,
+            "text": " And comment section,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 149.4,
+            "end": 150.08,
+            "text": " you guys tell me."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 150.08,
+            "end": 151.08,
+            "text": " I need to be sure."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 151.08,
+            "end": 153.4,
+            "text": " So I hope that you guys will complete it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 153.4,
+            "end": 155.08,
+            "text": " And it is very simple."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 155.08,
+            "end": 157.92000000000002,
+            "text": " I am sure many people will say that it is very simple."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 157.92000000000002,
+            "end": 160.04000000000002,
+            "text": " One thing that I will do with you guys."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 160.04000000000002,
+            "end": 161.84,
+            "text": " Is it to try and do it?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 161.84,
+            "end": 165.8,
+            "text": " You have told me the concept of using it more than you have."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 165.8,
+            "end": 167.56,
+            "text": " To solve this question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 167.56,
+            "end": 169.56,
+            "text": " So this was the question of today."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 169.56,
+            "end": 171.28,
+            "text": " I hope that you guys will enjoy it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 171.28,
+            "end": 173.96,
+            "text": " I will select it and then I will slash the control forward."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 173.96,
+            "end": 176.56,
+            "text": " And what happens to slash the control forward?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 176.56,
+            "end": 178.48,
+            "text": " You can comment on the uncomment."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 178.48,
+            "end": 179.84,
+            "text": " So I will slash the control forward."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 179.84,
+            "end": 180.88,
+            "text": " So see, they have uncommented."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 180.88,
+            "end": 182.8,
+            "text": " And then I will slash the control forward."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 182.8,
+            "end": 184.4,
+            "text": " So this comment is done."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 184.4,
+            "end": 186.6,
+            "text": " So you have to complete this website."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 186.6,
+            "end": 188.0,
+            "text": " It is a very simple problem."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 188.0,
+            "end": 190.2,
+            "text": " It is a straight forward problem."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 190.2,
+            "end": 192.28,
+            "text": " Everyone must solve it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 192.28,
+            "end": 194.04,
+            "text": " So now we will end this video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 194.04,
+            "end": 196.04,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise_1___Pure_HTML_Media_Player_",
+            "start": 196.04,
+            "end": 198.68,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, I will give you an exercise and I will solve all these exercises. So in the comment section, you write all the challenges accepted. If you accept my challenge, I will solve a question and you will have to solve it. And the more we have studied, Sigma Web Development course, the more exciting you will give a question. I hope you are equally excited. Let's roll the intro. So guys, I have already seen my video in the screen. If you haven't done all the exercises yet, click here and click on the bookmark and do the playlist. And if you haven't done the code access yet, click on the data link below. And I will update the videos as soon as I will be able to upload them. Now, I will make a folder for the questions. The folder name will definitely be video 12. I will put the shift and open it with code. And I will accept all these challenges. If you accept it, I will be happy with it. What do you guys do here? I will make an index.html and I will give you a question. So the question is, you are given 12 video files. Okay? 12 files, 6 audio and 6 video. And 6 video. Design a website using HTML only. And which shows these 12 files. Okay? I will drop the toggle word. So that you can see the word. So you have given 12 files. And what is the name of those files? 1.mp3, 2.mp3. So let me tell you what is the name of those files? 1.mp3, 2.mp3. So your MP3 is 6.mp3. Then you have 1.mp4, 2.mp4. All the way till 6.mp4. Okay? This is the file. So all these files are the 12 files. You have to preview them. So I hope this will happen. It is a very simple question. And you can comment quickly and give a challenge accepted. Because if you accept this challenge, write the first challenge accepted in the challenge. And whatever you want to give a code here, I will give it a shout out. I will write a challenge accepted. I will get a shout out. And comment section, you guys tell me. I need to be sure. So I hope that you guys will complete it. And it is very simple. I am sure many people will say that it is very simple. One thing that I will do with you guys. Is it to try and do it? You have told me the concept of using it more than you have. To solve this question. So this was the question of today. I hope that you guys will enjoy it. I will select it and then I will slash the control forward. And what happens to slash the control forward? You can comment on the uncomment. So I will slash the control forward. So see, they have uncommented. And then I will slash the control forward. So this comment is done. So you have to complete this website. It is a very simple problem. It is a straight forward problem. Everyone must solve it. So now we will end this video. Thank you so much guys for watching this video. And I will see you next time."
+}

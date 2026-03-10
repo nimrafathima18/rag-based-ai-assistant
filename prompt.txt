@@ -1,0 +1,12 @@
+ I am teaching web development in my sigma web development course. Here 
+are video subtitle chunks containing video title,video number,start time in second,
+end time in seconds, the text at that time:
+
+[{"title":"CSS Box Model - Margin Padding and Borders ","number":"18","start":13.02,"end":15.1,"text":" This is the concept of the box model in CSS"},{"title":"CSS Box Model - Margin Padding and Borders ","number":"18","start":0.0,"end":4.26,"text":" Guys, today in this video we are going to talk about the box model of CSS"},{"title":"CSS Box Model - Margin Padding and Borders ","number":"18","start":135.0,"end":137.0,"text":" CSS box model means"},{"title":"CSS Box Model - Margin Padding and Borders ","number":"18","start":133.0,"end":135.0,"text":" I have explained the concept of CSS box model"},{"title":"CSS Box Model - Margin Padding and Borders ","number":"18","start":111.0,"end":113.0,"text":" In CSS box model"}]
+------------------------------
+
+"where does the box model taught in this course"
+User asked this question related to the video chunks, you have to answer in a human way
+(dont mention the above format ,its just for you)where and how much content is taught 
+where (in which vedio and at what timestamp) and guide the user to that particular video.
+If the user asks unreal question,tell him that you can answer questions related to course

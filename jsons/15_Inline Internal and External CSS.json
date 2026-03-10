@@ -1,0 +1,2056 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 0.0,
+            "end": 6.0,
+            "text": " In this video we will see how to add a HTML page in CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 6.0,
+            "end": 9.0,
+            "text": " In HTML, there are three ways to add in CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 9.0,
+            "end": 14.0,
+            "text": " First, there is an online CSS that is used to add HTML pages in the style attribute"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 14.0,
+            "end": 17.0,
+            "text": " Now, there is an internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 17.0,
+            "end": 21.0,
+            "text": " The meaning of the internal CSS is to add the style tag in the CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 21.0,
+            "end": 24.0,
+            "text": " and then add the style tag in the CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 24.0,
+            "end": 27.0,
+            "text": " And then the most useful thing is the external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 27.0,
+            "end": 31.0,
+            "text": " And then create a .CSS file and then create a .CSS file in the style of the entire style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 31.0,
+            "end": 35.0,
+            "text": " In this video, I will tell you very closely what difference is there in these three"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 35.0,
+            "end": 38.0,
+            "text": " How to use and how to avoid and how to avoid"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 38.0,
+            "end": 41.0,
+            "text": " I am very excited to make this video like"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 41.0,
+            "end": 44.0,
+            "text": " and do not forget to write a signature on the comment section"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 44.0,
+            "end": 46.0,
+            "text": " Let's go to the computer screen"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 46.0,
+            "end": 48.0,
+            "text": " Let's go to the internet"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 48.0,
+            "end": 60.0,
+            "text": " So, in the third way, I will tell you that in any HTML page, CSS is used to add to the CSS file"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 60.0,
+            "end": 63.0,
+            "text": " Here, I will first do the first thing from here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " that I will make a video with a folder called Video 15"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 66.0,
+            "end": 71.0,
+            "text": " I will click and record it with a shift and then create an index.stml"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 71.0,
+            "end": 75.0,
+            "text": " and add a boilerplate template"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 75.0,
+            "end": 78.0,
+            "text": " And if you do not have a playlist access, you have to access it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 78.0,
+            "end": 81.0,
+            "text": " You have to access the playlist very important"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 81.0,
+            "end": 84.0,
+            "text": " Now I will come back to my video 15 HTML code"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 84.0,
+            "end": 86.0,
+            "text": " I have a basic HTML in my HTML code"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 86.0,
+            "end": 88.0,
+            "text": " I have written, I am a good boy"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 88.0,
+            "end": 91.0,
+            "text": " and after that I have written a catch one and I have written"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 91.0,
+            "end": 94.0,
+            "text": " that about me"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 94.0,
+            "end": 96.0,
+            "text": " And then I have added a div in it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 96.0,
+            "end": 98.0,
+            "text": " I am a good boy and I have added a paragraph"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 98.0,
+            "end": 101.0,
+            "text": " Everyone is good"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 101.0,
+            "end": 104.0,
+            "text": " In some way or the other"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 104.0,
+            "end": 108.0,
+            "text": " I have added this in any sense"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 108.0,
+            "end": 111.0,
+            "text": " I will click on the view and then I will drop the toggle word"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 111.0,
+            "end": 113.0,
+            "text": " I will not write the shift, I will write the write"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 113.0,
+            "end": 116.0,
+            "text": " I will go to the command palette and then toggle the screen"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " You have to listen to me carefully"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 118.0,
+            "end": 123.0,
+            "text": " If I want to style it, then I will do a very short way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 123.0,
+            "end": 125.0,
+            "text": " which I will do in a very short way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 125.0,
+            "end": 128.0,
+            "text": " I have a very quick and very short way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 128.0,
+            "end": 130.0,
+            "text": " I will add a style tag here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 130.0,
+            "end": 131.0,
+            "text": " First of all, let's preview it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 131.0,
+            "end": 134.0,
+            "text": " I have zoomed in to show you how it looks"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 134.0,
+            "end": 137.0,
+            "text": " But you will see it like this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 137.0,
+            "end": 140.0,
+            "text": " I will zoom in to show you how it looks"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 140.0,
+            "end": 143.0,
+            "text": " I will show you how it looks"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 143.0,
+            "end": 145.0,
+            "text": " I will add a background to this background"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 145.0,
+            "end": 148.0,
+            "text": " and then add a background to this background"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 148.0,
+            "end": 151.0,
+            "text": " Let's do it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 151.0,
+            "end": 153.0,
+            "text": " I will add a very quick and very quick way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 153.0,
+            "end": 155.0,
+            "text": " I will add a color to this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 155.0,
+            "end": 157.0,
+            "text": " and I will add a yellow to this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 157.0,
+            "end": 159.0,
+            "text": " You can see I am using the entire VSCode"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 159.0,
+            "end": 161.0,
+            "text": " I am using the entire VSCode"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 161.0,
+            "end": 163.0,
+            "text": " I am using the entire VSCode"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 163.0,
+            "end": 164.0,
+            "text": " which I am using"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 164.0,
+            "end": 167.0,
+            "text": " and that's one of the reasons we are using VSCode"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 167.0,
+            "end": 170.0,
+            "text": " If you are in a rep or online IDE"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 170.0,
+            "end": 171.0,
+            "text": " then you get the same support"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 171.0,
+            "end": 174.0,
+            "text": " This is the reason why we don't coding in the node pad"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " People asked me about starting the node pad"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " Why we don't do it in the node pad?"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 178.0,
+            "end": 180.0,
+            "text": " Why we don't do it in the node pad?"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 180.0,
+            "end": 182.0,
+            "text": " Now let's add another property"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 182.0,
+            "end": 185.0,
+            "text": " Let me show you how this property is applied"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 185.0,
+            "end": 188.0,
+            "text": " Now let's add a background to this background"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " background color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 190.0,
+            "end": 191.0,
+            "text": " Red"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " and background will also be red"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " I want to add the CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 195.0,
+            "end": 197.0,
+            "text": " I can do it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 197.0,
+            "end": 199.0,
+            "text": " I can add the individual elements"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 199.0,
+            "end": 201.0,
+            "text": " and I can do it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 201.0,
+            "end": 204.0,
+            "text": " Now this is not considered a good practice"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " It is not considered a good practice"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " It is not considered a good practice"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 208.0,
+            "end": 209.0,
+            "text": " I will tell you in a few days"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 209.0,
+            "end": 211.0,
+            "text": " but I will tell you two more ways"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 211.0,
+            "end": 213.0,
+            "text": " To add CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 213.0,
+            "end": 214.0,
+            "text": " to a web page"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 214.0,
+            "end": 215.0,
+            "text": " I will do one thing"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 215.0,
+            "end": 217.0,
+            "text": " I will write the title"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 217.0,
+            "end": 219.0,
+            "text": " I will write the title"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 219.0,
+            "end": 223.0,
+            "text": " Three ways to add CSS to HTML"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " So the first way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " I will write the title"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " I will use the dev"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 229.0,
+            "end": 230.0,
+            "text": " I will use the order list"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " I will write the list item"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " and I will write the first one"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 234.0,
+            "end": 235.0,
+            "text": " The first way is"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 235.0,
+            "end": 236.0,
+            "text": " Inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " So I will tell you about the online CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " Inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " that any element"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " will be applied"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " to the CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " in the style attribute"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " The CSS will be applied"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 250.0,
+            "end": 251.0,
+            "text": " and that's it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 251.0,
+            "end": 253.0,
+            "text": " So we have already told you about the online CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 253.0,
+            "end": 254.0,
+            "text": " The first way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " Now I will tell you the second way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " I will write the second way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 258.0,
+            "end": 259.0,
+            "text": " The second way is"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 259.0,
+            "end": 260.0,
+            "text": " the internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 260.0,
+            "end": 262.0,
+            "text": " So the second way is"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " Don't do it like this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " I will replicate it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " and I will add the style attribute"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 268.0,
+            "end": 270.0,
+            "text": " Don't do it like this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " Write a style tag"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " Don't confuse me"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " Listen carefully"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " Write the style tag"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " and then"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " click on the selector"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " The selector"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " I will do all the H1"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 286.0,
+            "end": 290.0,
+            "text": " background"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " yellow"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " and color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 294.0,
+            "end": 298.0,
+            "text": " I think I did the first color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " So I will do the background red"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " Okay, color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " and the red one"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " I did the background red"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " and now it's the same"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " How is this different from"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " Inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " I have to add the style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " in every element"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " If I have a H1"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " then I can do it automatically"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " But here I"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " I have to do it automatically"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " I have to do it automatically"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 326.0,
+            "end": 328.0,
+            "text": " I have to do it automatically"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 328.0,
+            "end": 330.0,
+            "text": " I have to do it again"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " I have done it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " I have added the style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " Now I have to change"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " For some reason"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " I have told my boss"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " that I don't have the background color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " I have to do the background color"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " I will do all the elements"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " and then I will do the red one"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " I will do the bulk edit"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 350.0,
+            "end": 354.0,
+            "text": " and if I am doing the internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " and I am not doing the bulk edit"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " then I can edit the bulk edit"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " I have to do the red one"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " and the H1 will be the whole H1"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " But if I have"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " written the style in every element"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " and the style is equal to the style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " then I will have to do all the elements"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " and then I will have to do the entire"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " individual"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " So this is why I don't use the same"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " and inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " you should know"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " why you can use it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " like you can do the internal"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " or the most useful"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " I will tell you about it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " Now the idea of external CSS is"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " that if you are writing internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " then your style will grow"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " I mean I am writing the CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " so your HTML file will grow"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " it will grow"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " So why don't we write the CSS here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " and write it here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " and don't we write the CSS in a file"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " That's the idea of external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " and write the things"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " here you will write here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " and write it in a file"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " so we will use a link"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " of the colon CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " so this shortcut will be written here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " I am saying that"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " in the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " if I write the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " in the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " and look there"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " I have written it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " so here I will show you"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " that I can write the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " and in the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " I will write it here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " and I will put the styles in it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " I have shown you that the styles are"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " not the background, not the yellow"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " but I will add it here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " so the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " I have left the link here"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " so what does the link do"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " it says that as a style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " sheet, do the style.css"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " it says that it is as simple as that"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " it says as simple as that"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " I hope you have understood"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " everything"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " and you will understand"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " that inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " and internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " what difference is there in the external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " Now I will tell you"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " when you will use the concept"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " you will not try to use"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " in the ideals of the scenario"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " but inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " if automatically is generated"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " I will tell you"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " now you will not be confused"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " now as a beginner"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " you will understand"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " that inline CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " you will have to avoid"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " and you will not"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " try to use it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " in the internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " when I used the website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " in my website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " I was using the woodstrap"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " but I had to tweak"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " to use the tools"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " in the internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " you will use the external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " when you are making a big"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " production grade website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " and in most of the cases"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " if you are working on a serious project"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " you will be making a production grade website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " and if you are making a production grade website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " then you will want"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " to use the best practices"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " and using the external style sheet"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " because"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " you can get a style sheet"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " from any HTML"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " or you can also"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " do your own"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " work on the style sheet"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " and in the HTML"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " you can do it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " in the HTML"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " you can do it"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " in this way"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " it becomes easy"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " if you use the external style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " and in most of the cases"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " you will be making a production grade project"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " you will be making a big"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " website"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " or you will be creating"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " Facebook"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " or whatever"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " in most of the cases"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " you will get"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " an external style sheet"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " so you will be making a revision"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " in the end"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " you will be making a style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " using the internal CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " and external CSS"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " so you will be making a style"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " or any name"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " or CSS file"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " you will be making a CSS file"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " I hope you will be able to"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " understand this difference"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " and I know that I am going"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " slow because"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " there are many people in this course"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " I am not doing any of these"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " so take note"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " don't forget to take note"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " I am going to repeat this"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " thank you so much"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " for watching the video"
+        },
+        {
+            "number": "15",
+            "title": "Inline Internal and External CSS ",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " see you next time"
+        }
+    ],
+    "text": " In this video we will see how to add a HTML page in CSS In HTML, there are three ways to add in CSS First, there is an online CSS that is used to add HTML pages in the style attribute Now, there is an internal CSS The meaning of the internal CSS is to add the style tag in the CSS and then add the style tag in the CSS And then the most useful thing is the external CSS And then create a .CSS file and then create a .CSS file in the style of the entire style In this video, I will tell you very closely what difference is there in these three How to use and how to avoid and how to avoid I am very excited to make this video like and do not forget to write a signature on the comment section Let's go to the computer screen Let's go to the internet So, in the third way, I will tell you that in any HTML page, CSS is used to add to the CSS file Here, I will first do the first thing from here that I will make a video with a folder called Video 15 I will click and record it with a shift and then create an index.stml and add a boilerplate template And if you do not have a playlist access, you have to access it You have to access the playlist very important Now I will come back to my video 15 HTML code I have a basic HTML in my HTML code I have written, I am a good boy and after that I have written a catch one and I have written that about me And then I have added a div in it I am a good boy and I have added a paragraph Everyone is good In some way or the other I have added this in any sense I will click on the view and then I will drop the toggle word I will not write the shift, I will write the write I will go to the command palette and then toggle the screen You have to listen to me carefully If I want to style it, then I will do a very short way which I will do in a very short way I have a very quick and very short way I will add a style tag here First of all, let's preview it I have zoomed in to show you how it looks But you will see it like this I will zoom in to show you how it looks I will show you how it looks I will add a background to this background and then add a background to this background Let's do it I will add a very quick and very quick way I will add a color to this and I will add a yellow to this You can see I am using the entire VSCode I am using the entire VSCode I am using the entire VSCode which I am using and that's one of the reasons we are using VSCode If you are in a rep or online IDE then you get the same support This is the reason why we don't coding in the node pad People asked me about starting the node pad Why we don't do it in the node pad? Why we don't do it in the node pad? Now let's add another property Let me show you how this property is applied Now let's add a background to this background background color Red and background will also be red I want to add the CSS I can do it I can add the individual elements and I can do it Now this is not considered a good practice It is not considered a good practice It is not considered a good practice I will tell you in a few days but I will tell you two more ways To add CSS to a web page I will do one thing I will write the title I will write the title Three ways to add CSS to HTML So the first way I will write the title I will use the dev I will use the order list I will write the list item and I will write the first one The first way is Inline CSS So I will tell you about the online CSS Inline CSS that any element will be applied to the CSS in the style attribute The CSS will be applied and that's it So we have already told you about the online CSS The first way Now I will tell you the second way I will write the second way The second way is the internal CSS So the second way is Don't do it like this I will replicate it and I will add the style attribute Don't do it like this Write a style tag Don't confuse me Listen carefully Write the style tag and then click on the selector The selector I will do all the H1 background yellow and color I think I did the first color So I will do the background red Okay, color and the red one I did the background red and now it's the same How is this different from Inline CSS I have to add the style in every element If I have a H1 then I can do it automatically But here I I have to do it automatically I have to do it automatically I have to do it automatically I have to do it again I have done it I have added the style Now I have to change For some reason I have told my boss that I don't have the background color I have to do the background color I will do all the elements and then I will do the red one I will do the bulk edit and if I am doing the internal CSS and I am not doing the bulk edit then I can edit the bulk edit I have to do the red one and the H1 will be the whole H1 But if I have written the style in every element and the style is equal to the style then I will have to do all the elements and then I will have to do the entire individual So this is why I don't use the same inline CSS and inline CSS you should know why you can use it like you can do the internal or the most useful external CSS I will tell you about it Now the idea of external CSS is that if you are writing internal CSS then your style will grow I mean I am writing the CSS so your HTML file will grow it will grow So why don't we write the CSS here and write it here and don't we write the CSS in a file That's the idea of external CSS and write the things here you will write here and write it in a file so we will use a link of the colon CSS so this shortcut will be written here I am saying that in the style.css if I write the style.css in the style.css and look there I have written it so here I will show you that I can write the style.css and in the style.css I will write it here and I will put the styles in it I have shown you that the styles are not the background, not the yellow but I will add it here so the style.css I have left the link here so what does the link do it says that as a style sheet, do the style.css it says that it is as simple as that it says as simple as that I hope you have understood everything and you will understand that inline CSS and internal CSS what difference is there in the external CSS Now I will tell you when you will use the concept inline CSS you will not try to use inline CSS in the ideals of the scenario but inline CSS if automatically is generated I will tell you now you will not be confused now as a beginner you will understand that inline CSS you will have to avoid internal CSS and you will not try to use it in the internal CSS when I used the website in my website I was using the woodstrap but I had to tweak to use the tools in the internal CSS you will use the external CSS when you are making a big production grade website and in most of the cases if you are working on a serious project you will be making a production grade website and if you are making a production grade website then you will want to use the best practices and using the external style sheet because you can get a style sheet from any HTML or you can also do your own work on the style sheet and in the HTML you can do it in the HTML you can do it in this way it becomes easy if you use the external style and in most of the cases you will be making a production grade project you will be making a big website or you will be creating Facebook or whatever in most of the cases you will get an external style sheet so you will be making a revision in the end you will be making a style using the internal CSS and external CSS so you will be making a style or any name or CSS file you will be making a CSS file I hope you will be able to understand this difference and I know that I am going slow because there are many people in this course I am going to repeat this I am going to repeat this I am going to repeat this I am going to repeat this I am going to repeat this I am not doing any of these so take note don't forget to take note I am going to repeat this thank you so much for watching the video see you next time"
+}

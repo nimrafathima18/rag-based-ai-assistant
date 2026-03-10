@@ -1,0 +1,2868 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " In today's video, I will tell you about the settings and paragraphs"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 3.2800000000000002,
+            "end": 6.38,
+            "text": " I will tell you about the anchor text"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 6.38,
+            "end": 9.84,
+            "text": " If you have found this course awesome, then like this video"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 9.84,
+            "end": 12.34,
+            "text": " Like and share it with your friends"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 12.34,
+            "end": 14.08,
+            "text": " In this video, we will make a small project"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 14.08,
+            "end": 15.64,
+            "text": " Which will be a bookmark website"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 15.64,
+            "end": 20.16,
+            "text": " This bookmark website will help you to get all your favorite websites"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 20.16,
+            "end": 22.12,
+            "text": " And you will be able to use it in actual use"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 22.12,
+            "end": 23.48,
+            "text": " So let's start quickly"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 23.48,
+            "end": 26.44,
+            "text": " In the comment, click the SIGMA BATCH OP"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 26.44,
+            "end": 27.84,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 30.0,
+            "end": 40.0,
+            "text": " So guys, as you can see, I have already made my computer screen"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 40.0,
+            "end": 43.76,
+            "text": " And if you haven't even done playlist access yet, then you can access it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 43.76,
+            "end": 45.6,
+            "text": " One more thing I want to tell you guys"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 45.6,
+            "end": 49.78,
+            "text": " Is that you will go to the post-itre on the github.com slash code"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 49.78,
+            "end": 52.78,
+            "text": " So you will get the Github repo of the SIGMA webda course"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 52.78,
+            "end": 55.72,
+            "text": " Now I have made all the videos of it and made a fullter"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 55.72,
+            "end": 57.6,
+            "text": " And made a completely different filter"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 57.6,
+            "end": 58.6,
+            "text": " So you will get it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 58.6,
+            "end": 61.88,
+            "text": " So you will get access from the source code"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 61.88,
+            "end": 64.42,
+            "text": " And also in the description, I will put the videos of it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 64.42,
+            "end": 66.12,
+            "text": " So there is no problem with the github"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 66.12,
+            "end": 69.32000000000001,
+            "text": " Now we will make a very basic website"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 69.32000000000001,
+            "end": 71.02,
+            "text": " But it will be very important for us"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 71.02,
+            "end": 73.32000000000001,
+            "text": " Because it will be our first useful website"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 73.32000000000001,
+            "end": 74.8,
+            "text": " So we will not take much time"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 74.8,
+            "end": 78.98,
+            "text": " I will make a new folder in this folder"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 78.98,
+            "end": 81.06,
+            "text": " And in this case, I will put the video for it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 81.06,
+            "end": 82.16,
+            "text": " Because it is our fourth video"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 82.16,
+            "end": 83.92,
+            "text": " So I will make it like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 83.92,
+            "end": 86.48,
+            "text": " And then I will click on the open with code"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 86.48,
+            "end": 88.48,
+            "text": " So that the folder is in our VS code"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 88.48,
+            "end": 90.16,
+            "text": " After doing this, I will do the same"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 90.16,
+            "end": 91.46000000000001,
+            "text": " Which we always do"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 91.46000000000001,
+            "end": 93.96000000000001,
+            "text": " Index.html, main.css"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 93.96000000000001,
+            "end": 96.48,
+            "text": " Here is Style.css and with that"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 96.48,
+            "end": 98.0,
+            "text": " Script.js"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 98.0,
+            "end": 99.76,
+            "text": " These are the three files we usually make"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 99.76,
+            "end": 101.88,
+            "text": " If I write CSS, I will write here and write script"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 101.88,
+            "end": 102.88,
+            "text": " I will write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 102.88,
+            "end": 106.28,
+            "text": " But for now, I will write some things here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 106.28,
+            "end": 107.78,
+            "text": " In the document"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 107.78,
+            "end": 109.52000000000001,
+            "text": " My bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 109.52000000000001,
+            "end": 111.64,
+            "text": " Okay, I will make the bookmark website"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 111.64,
+            "end": 113.42,
+            "text": " And I will write code with that"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 113.96000000000001,
+            "end": 115.7,
+            "text": " So all the titles you will see"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 115.7,
+            "end": 116.88,
+            "text": " Now I will write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 116.88,
+            "end": 117.48,
+            "text": " H1"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 117.48,
+            "end": 118.72,
+            "text": " What happens with H1?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 118.72,
+            "end": 122.08,
+            "text": " You can write it in your web page"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 122.08,
+            "end": 123.48,
+            "text": " We talked about basic structure"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 123.48,
+            "end": 125.48,
+            "text": " We said that it is HTML page"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 125.48,
+            "end": 127.08,
+            "text": " HTML is equal to EN"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 127.08,
+            "end": 129.24,
+            "text": " In EN, it is the value of the attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 129.24,
+            "end": 131.76,
+            "text": " In English, this is the content"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 131.76,
+            "end": 132.8,
+            "text": " Search engines"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 132.8,
+            "end": 135.64,
+            "text": " Or if any web page is linked"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 135.64,
+            "end": 137.36,
+            "text": " It will know that in English"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 137.36,
+            "end": 140.08,
+            "text": " It can parse this web page"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 140.08,
+            "end": 143.96,
+            "text": " It will also know that your web page is in English"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 143.96,
+            "end": 145.16000000000003,
+            "text": " Now here is the head"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 145.16000000000003,
+            "end": 146.44000000000003,
+            "text": " Which is the metadata"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 146.44000000000003,
+            "end": 147.4,
+            "text": " Which is the title"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 147.4,
+            "end": 148.24,
+            "text": " Which is the page"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 148.24,
+            "end": 149.68,
+            "text": " Which is the link of CSS"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 149.68,
+            "end": 150.96,
+            "text": " All this information"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 150.96,
+            "end": 152.68,
+            "text": " Body is the main content"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 152.68,
+            "end": 155.04000000000002,
+            "text": " Body is the tag to put the heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 155.04000000000002,
+            "end": 156.04000000000002,
+            "text": " Which is called H1"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 156.04000000000002,
+            "end": 157.92000000000002,
+            "text": " And I will write it in my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 157.92000000000002,
+            "end": 158.96,
+            "text": " So if I write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 158.96,
+            "end": 159.72000000000003,
+            "text": " My bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 159.72000000000003,
+            "end": 161.68,
+            "text": " So we will write this H1 tag"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 161.68,
+            "end": 164.24,
+            "text": " And if I want to live here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 164.24,
+            "end": 165.4,
+            "text": " I will click here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 165.4,
+            "end": 167.24,
+            "text": " And after that I will open it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 167.24,
+            "end": 168.36,
+            "text": " I will do this"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 168.36,
+            "end": 170.36,
+            "text": " And show it to my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 170.36,
+            "end": 172.36,
+            "text": " Now H1 should always use it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 172.36,
+            "end": 174.36,
+            "text": " I wrote it directly in my bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 174.36,
+            "end": 176.36,
+            "text": " Because I will tell the browser"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 176.36,
+            "end": 177.36,
+            "text": " This is my heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 177.36,
+            "end": 179.36,
+            "text": " And this is my first level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 179.36,
+            "end": 181.36,
+            "text": " Now I want to write in my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 181.36,
+            "end": 182.36,
+            "text": " In two ways"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 182.36,
+            "end": 183.36,
+            "text": " I want to write a main bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 183.36,
+            "end": 184.36,
+            "text": " And a secondary bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 184.36,
+            "end": 185.36,
+            "text": " So I will use H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 185.36,
+            "end": 187.36,
+            "text": " I mean the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 187.36,
+            "end": 188.36,
+            "text": " So if you wrote it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 188.36,
+            "end": 189.36,
+            "text": " If you have used Microsoft Word"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 189.36,
+            "end": 191.36,
+            "text": " You will know what H1H2 is"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 191.36,
+            "end": 192.36,
+            "text": " But if you don't know"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 192.36,
+            "end": 194.36,
+            "text": " I will tell you H1 is your main level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 194.36,
+            "end": 196.36,
+            "text": " And the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 196.36,
+            "end": 198.36,
+            "text": " I will tell you H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 198.36,
+            "end": 200.36,
+            "text": " I mean the main bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 200.36,
+            "end": 202.36,
+            "text": " And the secondary bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 202.36,
+            "end": 204.36,
+            "text": " I will do something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 204.36,
+            "end": 206.36,
+            "text": " And here I will"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 206.36,
+            "end": 208.36,
+            "text": " I will put some Alt shift"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 208.36,
+            "end": 210.36,
+            "text": " And I will do it"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 210.36,
+            "end": 212.36,
+            "text": " I will not use screen cast mode"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 212.36,
+            "end": 214.36,
+            "text": " So I have done Alt shift"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 214.36,
+            "end": 216.36,
+            "text": " And the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 216.36,
+            "end": 218.36,
+            "text": " This is the shortcut"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 218.36,
+            "end": 220.36,
+            "text": " You should know that if you press Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 220.36,
+            "end": 222.36,
+            "text": " And when you click here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 222.36,
+            "end": 224.36,
+            "text": " It will become a cursor"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 224.36,
+            "end": 226.36,
+            "text": " But when you click Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 226.36,
+            "end": 228.36,
+            "text": " If I click again"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 228.36,
+            "end": 230.36,
+            "text": " I will come back to the cursor"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 230.36,
+            "end": 232.36,
+            "text": " In this way I want to add all the books"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 232.36,
+            "end": 234.36,
+            "text": " And in the bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 234.36,
+            "end": 236.36,
+            "text": " I will add dash"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 236.36,
+            "end": 238.36,
+            "text": " I will write something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 238.36,
+            "end": 240.36,
+            "text": " I have written it here"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 240.36,
+            "end": 242.36,
+            "text": " And when I click Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 242.36,
+            "end": 244.36,
+            "text": " I will get multiple cut sets"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 244.36,
+            "end": 246.36,
+            "text": " Then I will type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 246.36,
+            "end": 248.36,
+            "text": " And I will type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 248.36,
+            "end": 250.36,
+            "text": " And if I want to type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 250.36,
+            "end": 252.36,
+            "text": " And if I want to write something like"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 252.36,
+            "end": 254.36,
+            "text": " Then I will type something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 254.36,
+            "end": 256.36,
+            "text": " And you can see"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 256.36,
+            "end": 258.36,
+            "text": " This is my main heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 258.36,
+            "end": 260.36,
+            "text": " This is my H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 260.36,
+            "end": 262.36,
+            "text": " This is my H1H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 262.36,
+            "end": 264.36,
+            "text": " And you will have the main heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 264.36,
+            "end": 266.36,
+            "text": " And you can see"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 266.36,
+            "end": 268.36,
+            "text": " You will have the main heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 268.36,
+            "end": 270.36,
+            "text": " And after that"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 270.36,
+            "end": 272.36,
+            "text": " You can add a lot of subheadings"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 272.36,
+            "end": 274.36,
+            "text": " So you can give the H6"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 274.36,
+            "end": 276.36,
+            "text": " And you can add H6"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 276.36,
+            "end": 278.36,
+            "text": " In HTML"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 278.36,
+            "end": 280.36,
+            "text": " You will not have to add H7"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 280.36,
+            "end": 290.36,
+            "text": " If you are using H6, you can use it as much as you want."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 290.36,
+            "end": 294.36,
+            "text": " I will duplicate the Alt Shift down."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 294.36,
+            "end": 296.36,
+            "text": " I will click Alt and click Alt."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 296.36,
+            "end": 300.36,
+            "text": " I will select all the shortcuts."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 300.36,
+            "end": 302.36,
+            "text": " I have added 2 shortcuts."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 302.36,
+            "end": 308.36,
+            "text": " I will click Backspace and then click Alt and then click H4."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 308.36,
+            "end": 318.36,
+            "text": " I will click H5 and then click H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 318.36,
+            "end": 320.36,
+            "text": " I will select H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 320.36,
+            "end": 326.36,
+            "text": " I will select H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 326.36,
+            "end": 332.36,
+            "text": " I will click H5 and then click H4."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 332.36,
+            "end": 342.36,
+            "text": " I will select H1 and H2 and H3 and H4 and H5 and H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 342.36,
+            "end": 346.36,
+            "text": " H6 is more than enough."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 346.36,
+            "end": 350.36,
+            "text": " I will show you the demonstration."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 350.36,
+            "end": 353.36,
+            "text": " I will add the main adding."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 353.36,
+            "end": 360.36,
+            "text": " I have given this feature of HTML. I have given this to H1 and H2. I have given this to H2 and H2."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 360.36,
+            "end": 365.36,
+            "text": " I have given this to H3 and H2. It has a wide range of text and mockup language."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 365.36,
+            "end": 368.36,
+            "text": " This is heading 2. What is the main heading page of HTML introduction?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 368.36,
+            "end": 374.36,
+            "text": " This is all the writing. I had no exercise in this. I have used this to use H3."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 374.36,
+            "end": 381.36,
+            "text": " Then I have come to H2. Because this has a hierarchy to build H1, H2, H4, H4, H5, H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 381.36,
+            "end": 387.36,
+            "text": " I hope you all understood. If you are commenting on this, you are starting slow."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 387.36,
+            "end": 394.36,
+            "text": " I am making this course as a beginner course. When I tell you in HTML, you all will be told that it is easy to make."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 394.36,
+            "end": 399.36,
+            "text": " I will tell you in a little bit of the story. I will be told in a little bit of the story."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 399.36,
+            "end": 404.36,
+            "text": " I will be told in a little bit of the story. I will be told in a little bit of the story."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 434.36,
+            "end": 440.36,
+            "text": " Now we want to write a paragraph. You can use P tag. P enter will be the paragraph."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 440.36,
+            "end": 446.36,
+            "text": " Now I will tell you a short trick. If you want to write a dummy paragraph in the image code, what will you do?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 446.36,
+            "end": 451.36,
+            "text": " You write here, I mean I wrote the law ram 23. And here you see the image abbreviation."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 451.36,
+            "end": 457.36,
+            "text": " This is the law ram 23. I will give 23 words. You can trap the word on the view."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 457.36,
+            "end": 460.36,
+            "text": " You will not get the horizontal straw bar. So you can trap the view."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 460.36,
+            "end": 466.36,
+            "text": " Now here you see the law ram absum dollars set. This is the dummy text. Why do we want dummy text?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 466.36,
+            "end": 471.36,
+            "text": " Because we want template. And we want to fill that template with something."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 471.36,
+            "end": 476.36,
+            "text": " We want to make a website that looks like the oya rooms."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 476.36,
+            "end": 483.36,
+            "text": " Now the oya become a member, oya for business. I don't want to write all this. I wrote a law ram here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 483.36,
+            "end": 488.36,
+            "text": " Now I want to write something here. I wrote a law ram 7. I will write a law ram 7."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 488.36,
+            "end": 494.36,
+            "text": " I will give the oya rooms. I will write them. So you use the placeholder to fill it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 494.36,
+            "end": 499.36,
+            "text": " My plan is that we will make popular websites. You will know how to work."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 499.36,
+            "end": 504.36,
+            "text": " This is also a popular website. If you use these services, you must write in the comment section."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 504.36,
+            "end": 511.36,
+            "text": " Now we will see more things like paragraph. You have to style it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 511.36,
+            "end": 519.36,
+            "text": " Now you see the paragraph. I wrote a law ram 23. I will enter the page."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 519.36,
+            "end": 524.36,
+            "text": " If I will write a law ram 10. I will write a lot of things. If I want a law ram 100."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 524.36,
+            "end": 528.36,
+            "text": " I will write a lot. I will write a lot of things. I will write a lot of things."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 528.36,
+            "end": 531.36,
+            "text": " This law ram value is very good. You will enjoy it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 531.36,
+            "end": 535.36,
+            "text": " And whenever we make popular websites, I will make Amazon.Ten."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 565.36,
+            "end": 570.36,
+            "text": " Now let's talk about the attributes of this course."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 570.36,
+            "end": 576.36,
+            "text": " I used the tag as HTML. The tag is the language attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 576.36,
+            "end": 580.36,
+            "text": " We didn't use the attribute in body. We didn't use the attribute in H1."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 580.36,
+            "end": 584.36,
+            "text": " We didn't use the attribute in P. But I can use the P make style attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 584.36,
+            "end": 589.36,
+            "text": " The online CSS is also called. I will read the background color."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 589.36,
+            "end": 594.36,
+            "text": " This is the background color. It is called as the online CSS."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 594.36,
+            "end": 599.36,
+            "text": " Through style attribute. If you add CSS, you can add CSS here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 599.36,
+            "end": 604.36,
+            "text": " But if you add style to the background, you will get the background red."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 604.36,
+            "end": 609.36,
+            "text": " I will add red red background. I will tell you that I will do this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 609.36,
+            "end": 613.36,
+            "text": " This color is already good. I can also add style in line."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 613.36,
+            "end": 620.36,
+            "text": " But when you are using the online styles, we will get a lot of maintenance."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 620.36,
+            "end": 623.36,
+            "text": " We want to shift the small bundle from browser to the small browser."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 623.36,
+            "end": 626.36,
+            "text": " And the website is more optimized."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 626.36,
+            "end": 629.36,
+            "text": " We avoid all these things. But in the online CSS, there is a style tag."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 629.36,
+            "end": 632.36,
+            "text": " But here there is a style attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 632.36,
+            "end": 635.36,
+            "text": " It is a tag. It is a type of attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 635.36,
+            "end": 637.36,
+            "text": " Through which we can style this element."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 637.36,
+            "end": 639.36,
+            "text": " We will read a lot of attributes."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 639.36,
+            "end": 643.36,
+            "text": " We will add an element to enhance functionality."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 643.36,
+            "end": 649.36,
+            "text": " This is the background color we have used for the background color."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 649.36,
+            "end": 659.36,
+            "text": " We will use this type of attribute to give properties to a tag."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 659.36,
+            "end": 662.36,
+            "text": " We will talk about the link."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 662.36,
+            "end": 666.36,
+            "text": " The link is called link relic attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 666.36,
+            "end": 671.36,
+            "text": " So what we can do with this attribute is to add the style sheet to CSS."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 671.36,
+            "end": 675.36,
+            "text": " We will add background color to this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 675.36,
+            "end": 679.36,
+            "text": " I will add body color to this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 679.36,
+            "end": 681.36,
+            "text": " And don't take tension."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 681.36,
+            "end": 684.36,
+            "text": " It will be a bit difficult to get tension."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 684.36,
+            "end": 687.36,
+            "text": " But I will tell you that I will do hot pink."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 687.36,
+            "end": 690.36,
+            "text": " We will talk about the functionality of VS code."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 690.36,
+            "end": 692.36,
+            "text": " This is a ninja tag."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 692.36,
+            "end": 694.36,
+            "text": " Over here, mouse."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 694.36,
+            "end": 697.36,
+            "text": " You can choose the color you want."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 697.36,
+            "end": 699.36,
+            "text": " I will leave it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 699.36,
+            "end": 703.36,
+            "text": " You can see the background color of my body."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 703.36,
+            "end": 706.36,
+            "text": " I will write ninja tag in the comment."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 706.36,
+            "end": 710.36,
+            "text": " Now we have come back to the index.html."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 710.36,
+            "end": 712.36,
+            "text": " I want to remove it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 712.36,
+            "end": 714.36,
+            "text": " I will comment on this style sheet."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 714.36,
+            "end": 718.36,
+            "text": " The background color of this style sheet was removed."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 718.36,
+            "end": 720.36,
+            "text": " This background color was from the CSS."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 720.36,
+            "end": 722.36,
+            "text": " This is very natural."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 722.36,
+            "end": 728.36,
+            "text": " I have made this style as well as the background color of this style."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 728.36,
+            "end": 732.36,
+            "text": " Now we will make a bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 732.36,
+            "end": 735.36,
+            "text": " Bookmark manager.html."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 735.36,
+            "end": 737.36,
+            "text": " I am making a different file."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 737.36,
+            "end": 739.36,
+            "text": " I will tell you about the different settings."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 739.36,
+            "end": 742.36,
+            "text": " I am going to make a useful bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 742.36,
+            "end": 745.36,
+            "text": " I will write bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 745.36,
+            "end": 748.36,
+            "text": " Now you guys know why this bookmark manager is making this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 748.36,
+            "end": 751.36,
+            "text": " This is our hand."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 751.36,
+            "end": 753.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 753.36,
+            "end": 755.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 755.36,
+            "end": 757.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 757.36,
+            "end": 759.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 759.36,
+            "end": 761.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 761.36,
+            "end": 763.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 763.36,
+            "end": 765.36,
+            "text": " This is our child."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 765.36,
+            "end": 767.36,
+            "text": " You can see here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 767.36,
+            "end": 770.36,
+            "text": " I will write H1 and this is my bookmark."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 770.36,
+            "end": 772.36,
+            "text": " I will write my bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 772.36,
+            "end": 774.36,
+            "text": " I will write H2 here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 774.36,
+            "end": 776.36,
+            "text": " I will write primary bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 776.36,
+            "end": 778.36,
+            "text": " I will write H2 from here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 778.36,
+            "end": 780.36,
+            "text": " I will write secondary bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 780.36,
+            "end": 783.36,
+            "text": " In fact, I will write here in all shift bottoms."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 783.36,
+            "end": 785.36,
+            "text": " I will write secondary bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 785.36,
+            "end": 786.36,
+            "text": " What will happen?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 786.36,
+            "end": 788.36,
+            "text": " I will write in this bookmark."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 788.36,
+            "end": 790.36,
+            "text": " I will write in paragraph 1."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 790.36,
+            "end": 791.36,
+            "text": " Google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 791.36,
+            "end": 792.36,
+            "text": " I will write like this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 792.36,
+            "end": 794.36,
+            "text": " We will write it from list."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 794.36,
+            "end": 796.36,
+            "text": " But in the next videos, I will tell you."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 796.36,
+            "end": 798.36,
+            "text": " How to list it?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 799.36,
+            "end": 802.36,
+            "text": " Google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 802.36,
+            "end": 804.36,
+            "text": " I will write here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 804.36,
+            "end": 806.36,
+            "text": " Open google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 806.36,
+            "end": 821.26,
+            "text": " I will put in"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 821.26,
+            "end": 824.26,
+            "text": " Here I will put it here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 824.26,
+            "end": 827.26,
+            "text": " You can see here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 827.26,
+            "end": 830.26,
+            "text": " You can see that this HRF is also available on Open Google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 830.26,
+            "end": 833.26,
+            "text": " We will make links to this type of app."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 833.26,
+            "end": 841.26,
+            "text": " You will see that as I am going to bookmarkmanager.html"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 841.26,
+            "end": 845.26,
+            "text": " You can see that you will see all the books on Open Google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 845.26,
+            "end": 848.26,
+            "text": " You can see that you will see that you will see that you will see all the books on Open Google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 848.26,
+            "end": 851.26,
+            "text": " You can notice that when I did not click on it,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 851.26,
+            "end": 853.26,
+            "text": " I have visited it and changed the color."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 853.26,
+            "end": 855.26,
+            "text": " You can see that when you visit it,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 855.26,
+            "end": 857.26,
+            "text": " you have converted it into a visited link."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 857.26,
+            "end": 859.26,
+            "text": " I am going to show you that I have visited it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 859.26,
+            "end": 861.26,
+            "text": " I will tell you one more thing."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 861.26,
+            "end": 864.26,
+            "text": " We want to open this new app."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 864.26,
+            "end": 866.26,
+            "text": " I am clicking it on the same app."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 866.26,
+            "end": 869.26,
+            "text": " If you want to open this app, you can use it as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 869.26,
+            "end": 872.26,
+            "text": " You can use this app as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 872.26,
+            "end": 875.26,
+            "text": " You can click this app as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 875.26,
+            "end": 877.26,
+            "text": " You can use this app as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 877.26,
+            "end": 879.26,
+            "text": " If you want to open this app or click on it,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 879.26,
+            "end": 881.26,
+            "text": " you can use this app as an attribute."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 881.26,
+            "end": 886.26,
+            "text": " You can write that the target is equal to underscore blank."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 886.26,
+            "end": 888.26,
+            "text": " If you give suggestions to VS code,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 888.26,
+            "end": 890.26,
+            "text": " I have written two interviews."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 890.26,
+            "end": 892.26,
+            "text": " There are notes and notes."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 892.26,
+            "end": 894.26,
+            "text": " You can write it in a Sust-editor."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 894.26,
+            "end": 896.26,
+            "text": " You can write it in a quality way."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 896.26,
+            "end": 898.26,
+            "text": " There are three VS codes."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 898.26,
+            "end": 900.26,
+            "text": " If you use Sust-editor,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 900.26,
+            "end": 903.26,
+            "text": " you will have to type the target is equal to underscore blank."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 903.26,
+            "end": 905.26,
+            "text": " It will be a little bit empty."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 905.26,
+            "end": 907.26,
+            "text": " If you write it in a few ways,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 907.26,
+            "end": 908.26,
+            "text": " I will click it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 908.26,
+            "end": 910.26,
+            "text": " I am not writing mouse wheel."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 910.26,
+            "end": 913.26,
+            "text": " If I write mouse wheel, I will open it in a few ways."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 913.26,
+            "end": 915.26,
+            "text": " I can open it in a few ways."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 915.26,
+            "end": 917.26,
+            "text": " I have written a simple open google."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 917.26,
+            "end": 920.26,
+            "text": " If you want, you can use it as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 920.26,
+            "end": 923.26,
+            "text": " You can use it as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 923.26,
+            "end": 925.26,
+            "text": " You can use it as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 925.26,
+            "end": 928.26,
+            "text": " I will write open facebook."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 928.26,
+            "end": 931.26,
+            "text": " You can click on facebook.com"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 931.26,
+            "end": 934.26,
+            "text": " I will write it in a manual."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 934.26,
+            "end": 936.26,
+            "text": " I will write it as a tool."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 936.26,
+            "end": 938.26,
+            "text": " We will write it in a manual."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 939.26,
+            "end": 941.26,
+            "text": " YouTube.com"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 941.26,
+            "end": 943.26,
+            "text": " Let's see whether it has been written here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 943.26,
+            "end": 946.26,
+            "text": " One thing is that it has been written in one line."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 946.26,
+            "end": 951.26,
+            "text": " If you want, then you can write it in a paragraph."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 951.26,
+            "end": 953.26,
+            "text": " This is a very dirty one."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 953.26,
+            "end": 955.26,
+            "text": " I am telling you in dirty way."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 955.26,
+            "end": 956.26,
+            "text": " I will tell you that."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 956.26,
+            "end": 959.26,
+            "text": " If you want to close the paragraph,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 959.26,
+            "end": 963.26,
+            "text": " I will shift the button, right arrow, I will control x."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 963.26,
+            "end": 966.26,
+            "text": " Then I will do all the cut-serves."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 966.26,
+            "end": 968.66,
+            "text": " Because if you go to a certain end, it will go to the end."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 969.36,
+            "end": 970.66,
+            "text": " And I will control it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 970.76,
+            "end": 972.16,
+            "text": " I have used it very short."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 972.16,
+            "end": 973.66,
+            "text": " And you will get many people like this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 974.66,
+            "end": 975.16,
+            "text": " What is this?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 975.46,
+            "end": 976.26,
+            "text": " If you are not sure."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 976.56,
+            "end": 979.86,
+            "text": " But I have simply done that VSCode functionality is used."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 979.86,
+            "end": 981.26,
+            "text": " Multiple cursor functionality."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 981.26,
+            "end": 983.16,
+            "text": " I have bought multiple cursor all the time."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 983.36,
+            "end": 984.56,
+            "text": " And I have used it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 984.66,
+            "end": 987.56,
+            "text": " This is not a good way to use the paragraphs."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 987.56,
+            "end": 988.86,
+            "text": " We don't even get lists."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 988.86,
+            "end": 989.86,
+            "text": " We make lists using them."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 989.86,
+            "end": 992.46,
+            "text": " But because we don't have the list, we are using the paragraph."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 992.46,
+            "end": 993.86,
+            "text": " But this will work for us."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 994.26,
+            "end": 995.36,
+            "text": " This will look like something."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 995.76,
+            "end": 997.46,
+            "text": " And the one we haven't visited, look, it is blue."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 997.46,
+            "end": 998.46,
+            "text": " We have visited Facebook."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 998.46,
+            "end": 999.46,
+            "text": " This color has also been applied."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 999.46,
+            "end": 1000.26,
+            "text": " We have visited Kora."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1000.26,
+            "end": 1001.46,
+            "text": " This color has also been applied."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1001.66,
+            "end": 1003.26,
+            "text": " So now, what are your primary bookmarks?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1003.26,
+            "end": 1004.76,
+            "text": " Which of your secondary bookmarks are you?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1004.76,
+            "end": 1006.5600000000001,
+            "text": " We are two secondary bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1006.5600000000001,
+            "end": 1007.96,
+            "text": " Secondary bookmarks are for you."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1007.96,
+            "end": 1009.76,
+            "text": " Which you are sometimes visiting."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1009.76,
+            "end": 1010.76,
+            "text": " Follow wikipedia.com."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1010.76,
+            "end": 1012.46,
+            "text": " Wikipedia.com has come here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1012.46,
+            "end": 1015.0600000000001,
+            "text": " And we will write the stack overflow."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1015.0600000000001,
+            "end": 1016.5600000000001,
+            "text": " We will write the spelling in the right way."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1016.5600000000001,
+            "end": 1018.76,
+            "text": " Stack overflow."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1019.16,
+            "end": 1020.0600000000001,
+            "text": " Stack overflow."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1020.0600000000001,
+            "end": 1021.16,
+            "text": " We will capitalize."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1021.16,
+            "end": 1022.76,
+            "text": " And now you can see the second bookmarks."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1022.76,
+            "end": 1024.46,
+            "text": " Your wikipedia and stack overflow has come."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1024.56,
+            "end": 1026.3600000000001,
+            "text": " So this is your bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1026.3600000000001,
+            "end": 1028.56,
+            "text": " And you can make this bookmark manager better."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1028.56,
+            "end": 1030.3600000000001,
+            "text": " We will learn how to do CSS styling."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1030.3600000000001,
+            "end": 1031.66,
+            "text": " And if you are looking for this next."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1031.66,
+            "end": 1032.8600000000001,
+            "text": " So don't worry."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1032.8600000000001,
+            "end": 1034.56,
+            "text": " This is a very simple step."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1034.56,
+            "end": 1036.06,
+            "text": " Don't worry about that."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1036.06,
+            "end": 1039.06,
+            "text": " Because we will do the time styling and designing."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1039.06,
+            "end": 1040.06,
+            "text": " We will talk about that."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1040.06,
+            "end": 1042.26,
+            "text": " Now you are looking at the bookmark."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1042.26,
+            "end": 1044.56,
+            "text": " Bookmark manager is your title."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1044.56,
+            "end": 1046.3600000000001,
+            "text": " And I will write it in H1."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1046.3600000000001,
+            "end": 1047.3600000000001,
+            "text": " So both of them are the same."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1047.3600000000001,
+            "end": 1048.16,
+            "text": " Our title is H1."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1048.16,
+            "end": 1050.16,
+            "text": " I mean, the title is also the same."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1050.16,
+            "end": 1052.3600000000001,
+            "text": " And my bookmarks are also written here."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1052.76,
+            "end": 1055.4599999999998,
+            "text": " So you can make a bookmark manager from this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1055.4599999999998,
+            "end": 1057.26,
+            "text": " You can use it in actual use."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1057.26,
+            "end": 1059.6599999999999,
+            "text": " And if you save it in some way."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1059.6599999999999,
+            "end": 1061.76,
+            "text": " Like I have this bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1061.76,
+            "end": 1064.76,
+            "text": " You can put it on your desktop."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1064.76,
+            "end": 1068.26,
+            "text": " So whenever you open a website, you will simply double it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1068.26,
+            "end": 1071.26,
+            "text": " If you double or double it, then you have to open it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1071.26,
+            "end": 1073.4599999999998,
+            "text": " You have to write it, open it, open it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1073.4599999999998,
+            "end": 1075.06,
+            "text": " You have to wrap it in a choos."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1075.06,
+            "end": 1078.06,
+            "text": " And then you have to always choose Google Chrome."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1078.06,
+            "end": 1079.86,
+            "text": " So I will always choose Google Chrome."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1079.86,
+            "end": 1081.06,
+            "text": " And I will always do it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1081.1599999999999,
+            "end": 1084.46,
+            "text": " So whenever I double or double, I will open it from Google Chrome."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1084.46,
+            "end": 1085.76,
+            "text": " So this is our bookmark manager."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1085.76,
+            "end": 1087.26,
+            "text": " I hope you all liked it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1087.26,
+            "end": 1088.76,
+            "text": " I have a request from you."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1088.76,
+            "end": 1090.46,
+            "text": " Today our four videos are complete."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1090.46,
+            "end": 1091.96,
+            "text": " So if you like a good course,"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1091.96,
+            "end": 1094.46,
+            "text": " I will share this with my friends."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1094.46,
+            "end": 1096.1599999999999,
+            "text": " I know you will share it very less."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1096.1599999999999,
+            "end": 1098.6599999999999,
+            "text": " But if you will do it, then don't give me much strength."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1098.6599999999999,
+            "end": 1101.56,
+            "text": " And I will try to get more courses like this."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1101.56,
+            "end": 1104.1599999999999,
+            "text": " Many people are saying that how are the courses free?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1104.1599999999999,
+            "end": 1105.6599999999999,
+            "text": " How did you get the benefit?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1105.6599999999999,
+            "end": 1107.76,
+            "text": " I will find the ways to make more money."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1107.86,
+            "end": 1112.66,
+            "text": " But the thing is that this course is going to be a big course."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1112.66,
+            "end": 1114.16,
+            "text": " I will do all the development."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1114.16,
+            "end": 1115.66,
+            "text": " I will put everything in it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1115.66,
+            "end": 1118.16,
+            "text": " And you will learn more from less time."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1118.16,
+            "end": 1119.96,
+            "text": " I have been very late to get the benefits."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1119.96,
+            "end": 1122.26,
+            "text": " I had told all the companies that they launch paid course."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1122.26,
+            "end": 1123.36,
+            "text": " They are doing our platform."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1123.36,
+            "end": 1125.56,
+            "text": " I have not told them that they are very late to get the benefits."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1125.56,
+            "end": 1128.16,
+            "text": " And they told me that they launch paid course."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1128.16,
+            "end": 1129.16,
+            "text": " Why are you doing this?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1129.16,
+            "end": 1130.36,
+            "text": " You will regret your decision."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1130.36,
+            "end": 1132.66,
+            "text": " But hopefully I will not regret my decision."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1132.66,
+            "end": 1134.16,
+            "text": " To make this course free."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1134.16,
+            "end": 1135.66,
+            "text": " I will earn money from other ways."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1135.76,
+            "end": 1137.5600000000002,
+            "text": " And I will teach you this course."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1137.5600000000002,
+            "end": 1141.3600000000001,
+            "text": " How can you earn money from the web development?"
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1141.3600000000001,
+            "end": 1144.16,
+            "text": " With that said, I will put the description in it."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1144.16,
+            "end": 1147.16,
+            "text": " You can take the source code from the repository."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1147.16,
+            "end": 1150.3600000000001,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "4",
+            "title": "Heading__Paragraphs_and_Links_",
+            "start": 1150.3600000000001,
+            "end": 1152.3600000000001,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, I will tell you about the settings and paragraphs I will tell you about the anchor text If you have found this course awesome, then like this video Like and share it with your friends In this video, we will make a small project Which will be a bookmark website This bookmark website will help you to get all your favorite websites And you will be able to use it in actual use So let's start quickly In the comment, click the SIGMA BATCH OP Let's roll the intro So guys, as you can see, I have already made my computer screen And if you haven't even done playlist access yet, then you can access it One more thing I want to tell you guys Is that you will go to the post-itre on the github.com slash code So you will get the Github repo of the SIGMA webda course Now I have made all the videos of it and made a fullter And made a completely different filter So you will get it So you will get access from the source code And also in the description, I will put the videos of it So there is no problem with the github Now we will make a very basic website But it will be very important for us Because it will be our first useful website So we will not take much time I will make a new folder in this folder And in this case, I will put the video for it Because it is our fourth video So I will make it like this And then I will click on the open with code So that the folder is in our VS code After doing this, I will do the same Which we always do Index.html, main.css Here is Style.css and with that Script.js These are the three files we usually make If I write CSS, I will write here and write script I will write here But for now, I will write some things here In the document My bookmarks Okay, I will make the bookmark website And I will write code with that So all the titles you will see Now I will write here H1 What happens with H1? You can write it in your web page We talked about basic structure We said that it is HTML page HTML is equal to EN In EN, it is the value of the attribute In English, this is the content Search engines Or if any web page is linked It will know that in English It can parse this web page It will also know that your web page is in English Now here is the head Which is the metadata Which is the title Which is the page Which is the link of CSS All this information Body is the main content Body is the tag to put the heading Which is called H1 And I will write it in my bookmarks So if I write here My bookmarks So we will write this H1 tag And if I want to live here I will click here And after that I will open it I will do this And show it to my bookmarks Now H1 should always use it I wrote it directly in my bookmark Because I will tell the browser This is my heading And this is my first level heading Now I want to write in my bookmarks In two ways I want to write a main bookmark And a secondary bookmark So I will use H2 I mean the other level heading So if you wrote it If you have used Microsoft Word You will know what H1H2 is But if you don't know I will tell you H1 is your main level heading And the other level heading I will tell you H2 I mean the main bookmarks And the secondary bookmarks I will do something like this And here I will I will put some Alt shift And I will do it I will not use screen cast mode So I have done Alt shift And the other level heading This is the shortcut You should know that if you press Alt And when you click here It will become a cursor But when you click Alt If I click again I will come back to the cursor In this way I want to add all the books And in the bookmarks I will add dash I will write something like this I have written it here And when I click Alt I will get multiple cut sets Then I will type whatever I want And I will type whatever I want And if I want to type whatever I want And if I want to write something like Then I will type something like this And you can see This is my main heading This is my H2 This is my H1H2 And you will have the main heading And you can see You will have the main heading And after that You can add a lot of subheadings So you can give the H6 And you can add H6 In HTML You will not have to add H7 If you are using H6, you can use it as much as you want. I will duplicate the Alt Shift down. I will click Alt and click Alt. I will select all the shortcuts. I have added 2 shortcuts. I will click Backspace and then click Alt and then click H4. I will click H5 and then click H6. I will select H6. I will select H6. I will click H5 and then click H4. I will select H1 and H2 and H3 and H4 and H5 and H6. H6 is more than enough. I will show you the demonstration. I will add the main adding. I have given this feature of HTML. I have given this to H1 and H2. I have given this to H2 and H2. I have given this to H3 and H2. It has a wide range of text and mockup language. This is heading 2. What is the main heading page of HTML introduction? This is all the writing. I had no exercise in this. I have used this to use H3. Then I have come to H2. Because this has a hierarchy to build H1, H2, H4, H4, H5, H6. I hope you all understood. If you are commenting on this, you are starting slow. I am making this course as a beginner course. When I tell you in HTML, you all will be told that it is easy to make. I will tell you in a little bit of the story. I will be told in a little bit of the story. I will be told in a little bit of the story. I will be told in a little bit of the story. Now we want to write a paragraph. You can use P tag. P enter will be the paragraph. Now I will tell you a short trick. If you want to write a dummy paragraph in the image code, what will you do? You write here, I mean I wrote the law ram 23. And here you see the image abbreviation. This is the law ram 23. I will give 23 words. You can trap the word on the view. You will not get the horizontal straw bar. So you can trap the view. Now here you see the law ram absum dollars set. This is the dummy text. Why do we want dummy text? Because we want template. And we want to fill that template with something. We want to make a website that looks like the oya rooms. Now the oya become a member, oya for business. I don't want to write all this. I wrote a law ram here. Now I want to write something here. I wrote a law ram 7. I will write a law ram 7. I will give the oya rooms. I will write them. So you use the placeholder to fill it. My plan is that we will make popular websites. You will know how to work. This is also a popular website. If you use these services, you must write in the comment section. Now we will see more things like paragraph. You have to style it. Now you see the paragraph. I wrote a law ram 23. I will enter the page. If I will write a law ram 10. I will write a lot of things. If I want a law ram 100. I will write a lot. I will write a lot of things. I will write a lot of things. This law ram value is very good. You will enjoy it. And whenever we make popular websites, I will make Amazon.Ten. Now let's talk about the attributes of this course. I used the tag as HTML. The tag is the language attribute. We didn't use the attribute in body. We didn't use the attribute in H1. We didn't use the attribute in P. But I can use the P make style attribute. The online CSS is also called. I will read the background color. This is the background color. It is called as the online CSS. Through style attribute. If you add CSS, you can add CSS here. But if you add style to the background, you will get the background red. I will add red red background. I will tell you that I will do this. This color is already good. I can also add style in line. But when you are using the online styles, we will get a lot of maintenance. We want to shift the small bundle from browser to the small browser. And the website is more optimized. We avoid all these things. But in the online CSS, there is a style tag. But here there is a style attribute. It is a tag. It is a type of attribute. Through which we can style this element. We will read a lot of attributes. We will add an element to enhance functionality. This is the background color we have used for the background color. We will use this type of attribute to give properties to a tag. We will talk about the link. The link is called link relic attribute. So what we can do with this attribute is to add the style sheet to CSS. We will add background color to this. I will add body color to this. And don't take tension. It will be a bit difficult to get tension. But I will tell you that I will do hot pink. We will talk about the functionality of VS code. This is a ninja tag. Over here, mouse. You can choose the color you want. I will leave it. You can see the background color of my body. I will write ninja tag in the comment. Now we have come back to the index.html. I want to remove it. I will comment on this style sheet. The background color of this style sheet was removed. This background color was from the CSS. This is very natural. I have made this style as well as the background color of this style. Now we will make a bookmark manager. Bookmark manager.html. I am making a different file. I will tell you about the different settings. I am going to make a useful bookmark manager. I will write bookmark manager. Now you guys know why this bookmark manager is making this. This is our hand. This is our child. This is our child. This is our child. This is our child. This is our child. This is our child. This is our child. You can see here. I will write H1 and this is my bookmark. I will write my bookmarks. I will write H2 here. I will write primary bookmarks. I will write H2 from here. I will write secondary bookmarks. In fact, I will write here in all shift bottoms. I will write secondary bookmarks. What will happen? I will write in this bookmark. I will write in paragraph 1. Google. I will write like this. We will write it from list. But in the next videos, I will tell you. How to list it? Google. I will write here. Open google. I will put in Here I will put it here. You can see here. You can see that this HRF is also available on Open Google. We will make links to this type of app. You will see that as I am going to bookmarkmanager.html You can see that you will see all the books on Open Google. You can see that you will see that you will see that you will see all the books on Open Google. You can notice that when I did not click on it, I have visited it and changed the color. You can see that when you visit it, you have converted it into a visited link. I am going to show you that I have visited it. I will tell you one more thing. We want to open this new app. I am clicking it on the same app. If you want to open this app, you can use it as a tool. You can use this app as a tool. You can click this app as a tool. You can use this app as a tool. If you want to open this app or click on it, you can use this app as an attribute. You can write that the target is equal to underscore blank. If you give suggestions to VS code, I have written two interviews. There are notes and notes. You can write it in a Sust-editor. You can write it in a quality way. There are three VS codes. If you use Sust-editor, you will have to type the target is equal to underscore blank. It will be a little bit empty. If you write it in a few ways, I will click it. I am not writing mouse wheel. If I write mouse wheel, I will open it in a few ways. I can open it in a few ways. I have written a simple open google. If you want, you can use it as a tool. You can use it as a tool. You can use it as a tool. I will write open facebook. You can click on facebook.com I will write it in a manual. I will write it as a tool. We will write it in a manual. YouTube.com Let's see whether it has been written here. One thing is that it has been written in one line. If you want, then you can write it in a paragraph. This is a very dirty one. I am telling you in dirty way. I will tell you that. If you want to close the paragraph, I will shift the button, right arrow, I will control x. Then I will do all the cut-serves. Because if you go to a certain end, it will go to the end. And I will control it. I have used it very short. And you will get many people like this. What is this? If you are not sure. But I have simply done that VSCode functionality is used. Multiple cursor functionality. I have bought multiple cursor all the time. And I have used it. This is not a good way to use the paragraphs. We don't even get lists. We make lists using them. But because we don't have the list, we are using the paragraph. But this will work for us. This will look like something. And the one we haven't visited, look, it is blue. We have visited Facebook. This color has also been applied. We have visited Kora. This color has also been applied. So now, what are your primary bookmarks? Which of your secondary bookmarks are you? We are two secondary bookmarks. Secondary bookmarks are for you. Which you are sometimes visiting. Follow wikipedia.com. Wikipedia.com has come here. And we will write the stack overflow. We will write the spelling in the right way. Stack overflow. Stack overflow. We will capitalize. And now you can see the second bookmarks. Your wikipedia and stack overflow has come. So this is your bookmark manager. And you can make this bookmark manager better. We will learn how to do CSS styling. And if you are looking for this next. So don't worry. This is a very simple step. Don't worry about that. Because we will do the time styling and designing. We will talk about that. Now you are looking at the bookmark. Bookmark manager is your title. And I will write it in H1. So both of them are the same. Our title is H1. I mean, the title is also the same. And my bookmarks are also written here. So you can make a bookmark manager from this. You can use it in actual use. And if you save it in some way. Like I have this bookmark manager. You can put it on your desktop. So whenever you open a website, you will simply double it. If you double or double it, then you have to open it. You have to write it, open it, open it. You have to wrap it in a choos. And then you have to always choose Google Chrome. So I will always choose Google Chrome. And I will always do it. So whenever I double or double, I will open it from Google Chrome. So this is our bookmark manager. I hope you all liked it. I have a request from you. Today our four videos are complete. So if you like a good course, I will share this with my friends. I know you will share it very less. But if you will do it, then don't give me much strength. And I will try to get more courses like this. Many people are saying that how are the courses free? How did you get the benefit? I will find the ways to make more money. But the thing is that this course is going to be a big course. I will do all the development. I will put everything in it. And you will learn more from less time. I have been very late to get the benefits. I had told all the companies that they launch paid course. They are doing our platform. I have not told them that they are very late to get the benefits. And they told me that they launch paid course. Why are you doing this? You will regret your decision. But hopefully I will not regret my decision. To make this course free. I will earn money from other ways. And I will teach you this course. How can you earn money from the web development? With that said, I will put the description in it. You can take the source code from the repository. Thank you so much for watching this video. And I will see you next time."
+}
